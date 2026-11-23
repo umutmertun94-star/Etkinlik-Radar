@@ -1,254 +1,5 @@
 [
  {
-  "title": "Joomla! World Conference",
-  "url": "https://conference.joomla.org",
-  "category": "veri-merkezi",
-  "source": "confstech",
-  "start_date": "2026-10-16",
-  "end_date": "2026-10-18",
-  "city": "Potsdam",
-  "country": "Germany",
-  "online": true,
-  "first_seen": "2026-08-12",
-  "needs_review": false,
-  "extra": {},
-  "id": "94c97e30812c02b9"
- },
- {
-  "title": "Developer Summit 2026",
-  "url": "https://kommunity.com/devnot/events/developer-summit-2026-88dda516",
-  "category": "yapay-zeka",
-  "source": "kommunity",
-  "start_date": "2026-10-17",
-  "end_date": null,
-  "city": "Elite World Grand İstanbul Küçükyalı",
-  "country": "Türkiye",
-  "online": false,
-  "first_seen": "2026-08-24",
-  "needs_review": false,
-  "extra": {},
-  "id": "e9da9f709b31d985"
- },
- {
-  "title": "19. Uluslararası Bilgi Güvenliği ve Kriptoloji Konferansı ...",
-  "url": "https://bilgiguvenligi.org.tr/2026/10/30/19-uluslararasi-bilgi-guvenligi-ve-kriptoloji-konferansi-isc-turkiye-2026/",
-  "category": "siber-guvenlik",
-  "source": "ddg-kesif",
-  "start_date": "2026-10-20",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-11-16",
-  "needs_review": false,
-  "extra": {
-   "query": "siber güvenlik konferansı 2026 Türkiye",
-   "snippet": "Oct 30, 2026 · Bilgi Güvenliği Derneği tarafından bu yıl 19’uncusu düzenlenen Uluslararası Bilgi Güvenliği ve Kriptoloji Konferansı (ISC Türkiye 2026), 20-21 Ekim 2026 tarihlerinde Bilgi Teknolojileri",
-   "engine": "ddg",
-   "llm_relevance": 8,
-   "llm_extracted": true
-  },
-  "id": "94d89cf052ac9e40"
- },
- {
-  "title": "2026 – Bilgi Güvenliği Derneği",
-  "url": "https://bilgiguvenligi.org.tr/2026/",
-  "category": "siber-guvenlik",
-  "source": "ddg-kesif",
-  "start_date": "2026-10-20",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-11-16",
-  "needs_review": false,
-  "extra": {
-   "query": "siber güvenlik konferansı 2026 Türkiye",
-   "snippet": "19. Uluslararası Bilgi Güvenliği ve Kriptoloji Konferansı (ISC Türkiye 2026) “Yeni Dünya Düzeninde Siber Savaşlar” ana temasıyla, 20-21 Ekim 2026 tarihlerinde Ankara’da gerçekleştirildi.",
-   "engine": "ddg",
-   "llm_relevance": 8,
-   "llm_extracted": true
-  },
-  "id": "363b4f0c454bf14f"
- },
- {
-  "title": "Chatbot ve Konuşma AI Geliştirme Bootcamp",
-  "url": "https://kommunity.com/techistanbul/events/chatbot-ve-konusma-ai-gelistirme-bootcamp-80dec900",
-  "category": "yapay-zeka",
-  "source": "kommunity",
-  "start_date": "2026-10-20",
-  "end_date": null,
-  "city": null,
-  "country": "Türkiye",
-  "online": true,
-  "first_seen": "2026-10-05",
-  "needs_review": false,
-  "extra": {},
-  "id": "adaee6423ad813b0"
- },
- {
-  "title": "ISC TURKİYE 2026 – ISC Türkiye",
-  "url": "https://iscturkiye.com/isc-turkiye-2026-devami/",
-  "category": "siber-guvenlik",
-  "source": "ddg-kesif",
-  "start_date": "2026-10-20",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-11-16",
-  "needs_review": false,
-  "extra": {
-   "query": "siber güvenlik konferansı 2026 Türkiye",
-   "snippet": "19. Uluslararası Bilgi Güvenliği ve Kriptoloji Konferansı (ISC Türkiye 2026) “Yeni Dünya Düzeninde Siber Savaşlar” ana temasıyla, 20-21 Ekim 2026 tarihlerinde Ankara’da gerçekleştirildi. 2.000’in üzer",
-   "engine": "ddg",
-   "llm_relevance": 8,
-   "llm_extracted": true
-  },
-  "id": "f446f8fa7e550a87"
- },
- {
-  "title": "Vibe Coding 101: Yapay Zeka ile Üreten Kadınlar",
-  "url": "https://kommunity.com/techistanbul/events/vibe-coding-101-yapay-zeka-ile-ureten-kadinlar-86df599e",
-  "category": "yapay-zeka",
-  "source": "kommunity",
-  "start_date": "2026-10-20",
-  "end_date": null,
-  "city": "Tech Istanbul | Şişhane",
-  "country": "Türkiye",
-  "online": false,
-  "first_seen": "2026-10-19",
-  "needs_review": false,
-  "extra": {},
-  "id": "499f54c2e4fae0cf"
- },
- {
-  "title": "AI Governance Working Group Meeting (October 21st)",
-  "url": "https://edmcouncil.org/webinar/ai-governance-working-group-meeting-oct-21-2026/",
-  "category": "ai-governance",
-  "source": "ddg-kesif",
-  "start_date": "2026-10-21",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-11-09",
-  "needs_review": false,
-  "extra": {
-   "query": "AI governance webinar 2026 register",
-   "snippet": "Oct 21, 2026 · Join us bi-weekly as we work through operating models, implementation playbooks, maturity models, and real-world case studies. Your voice, your challenges, your expertise—they belong in",
-   "engine": "ddg",
-   "llm_relevance": 7,
-   "llm_extracted": true
-  },
-  "id": "3676d21b7241a50d"
- },
- {
-  "title": "P99 CONF",
-  "url": "https://www.techmeme.com/r2/p99conf.io_-BGjvidto.htm",
-  "category": "genel-bt",
-  "source": "techmeme-events",
-  "start_date": "2026-10-21",
-  "end_date": "2026-10-22",
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-08-24",
-  "needs_review": true,
-  "extra": {
-   "date_raw": "Oct 21-22",
-   "llm_relevance": 7
-  },
-  "id": "473fbaf21e71e4db"
- },
- {
-  "title": "TRAI Meet-Up #110: Enerji, Lojistik ve Akıllı Şehirlerde ...",
-  "url": "https://ekosistemturk.com/trai-meet-up-110-enerji-lojistik-ve-akilli-sehirlerde-yapay-zeka-etkisi-cevrimici-etkinligi",
-  "category": "yapay-zeka",
-  "source": "ddg-kesif",
-  "start_date": "2026-10-21",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-10-05",
-  "needs_review": false,
-  "extra": {
-   "query": "TRAI yapay zeka meetup etkinlik",
-   "snippet": "TRAI Meet-Up #110, 21 Ekim 2026 tarihinde, Enerji, Lojistik ve Akıllı Şehirlerde Yapay Zeka Etkisi konusunu mercek altına alıyor. Yapay zeka alanındaki farklı konuların derinlemesine ele alındığı bu a",
-   "engine": "ddg",
-   "llm_relevance": 8,
-   "llm_extracted": true
-  },
-  "id": "e2d96e7e6164281f"
- },
- {
-  "title": "TRAI Meet-Up (aylık yapay zeka buluşması)",
-  "url": "https://turkiye.ai/trai-meet-up/",
-  "category": "yapay-zeka",
-  "source": "cekirdek-liste",
-  "start_date": "2026-10-21",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-08-14",
-  "needs_review": false,
-  "extra": {},
-  "id": "723ea798259c272d"
- },
- {
-  "title": "ULUSLARARASI YAPAY ZEKÂ VE DİSİPLİNLERARASI UYGULAMALAR KONGRESİ",
-  "url": "https://www.atlasconference.org/ai",
-  "category": "yapay-zeka",
-  "source": "ddg-kesif",
-  "start_date": "2026-10-21",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-10-26",
-  "needs_review": false,
-  "extra": {
-   "query": "yapay zeka konferansı 2026 İstanbul Ankara",
-   "snippet": "4 days ago · 21-22 Ekim 2026 / İstanbul, Türkiye Atlas Üniversitesi Yüz yüze (KESİN) ve Online Kongre Hakkında Uluslararası Yapay Zekâ ve Disiplinlerarası Uygulamalar Kongresi, yapay zekâ alanındaki g",
-   "engine": "ddg",
-   "llm_relevance": 9,
-   "llm_extracted": true
-  },
-  "id": "031c89e105257c15"
- },
- {
-  "title": "Yurt Dışında Kariyer: Deneyimler ve Yol Haritası",
-  "url": "https://kommunity.com/techistanbul/events/yurt-disinda-kariyer-deneyimler-ve-yol-haritasi-45f4ad75",
-  "category": "yapay-zeka",
-  "source": "kommunity",
-  "start_date": "2026-10-21",
-  "end_date": null,
-  "city": "Tech Istanbul | Şişhane",
-  "country": "Türkiye",
-  "online": false,
-  "first_seen": "2026-10-19",
-  "needs_review": false,
-  "extra": {},
-  "id": "681eed9b49cb3791"
- },
- {
-  "title": "All Day AI",
-  "url": "https://www.alldayai.com",
-  "category": "siber-guvenlik",
-  "source": "confstech",
-  "start_date": "2026-10-22",
-  "end_date": "2026-10-22",
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-09-21",
-  "needs_review": false,
-  "extra": {},
-  "id": "35deec01ad28ba9f"
- },
- {
   "title": "Vector in Databases",
   "url": "https://buildevcon.com/events/vector-in-databases",
   "category": "genel-bt",
@@ -324,48 +75,6 @@
    "llm_extracted": true
   },
   "id": "46785f3dcd056bae"
- },
- {
-  "title": "Quantum + AI | October 25-27, 2026 | New York City",
-  "url": "https://iqtevent.com/quantumai/register-form/",
-  "category": "kuantum",
-  "source": "ddg-kesif",
-  "start_date": "2026-10-25",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-11-16",
-  "needs_review": false,
-  "extra": {
-   "query": "site:iqtevent.com",
-   "snippet": "RSVP for New York Harbor Cruise on October 25 from 5:30pm – 8:00pm (Limited capacity)",
-   "engine": "ddg",
-   "llm_relevance": 7,
-   "llm_extracted": true
-  },
-  "id": "821424fae70edfaf"
- },
- {
-  "title": "Quantum + AI | October 25-27, 2026 | New York City",
-  "url": "https://iqtevent.com/quantumai/",
-  "category": "kuantum",
-  "source": "ddg-kesif",
-  "start_date": "2026-10-26",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-11-16",
-  "needs_review": false,
-  "extra": {
-   "query": "site:iqtevent.com",
-   "snippet": "Oct 26, 2026 · EVERYONE BUILDING QUANTUM + AI WILL BE IN NEW YORK CITY THIS OCTOBER! IQT’s flagship conference, Q+AI 2026 (3.0), is the leading event worldwide devoted to the convergence of quantum co",
-   "engine": "ddg",
-   "llm_relevance": 7,
-   "llm_extracted": true
-  },
-  "id": "d931bb7468da9237"
  },
  {
   "title": "The ACS/IEEE 23rd International Conference on Computer Systems and Applications",
@@ -533,6 +242,27 @@
   "id": "7b67cc385338c990"
  },
  {
+  "title": "Q-Day is Coming: Are You Ready Post Quantum Cryptography? San ...",
+  "url": "https://www.sans.org/webcasts/sans-san-francisco-2026-q-day-is-coming-are-you-ready-post-quantum-cryptography",
+  "category": "kuantum",
+  "source": "ddg-kesif",
+  "start_date": "2026-11-04",
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-11-23",
+  "needs_review": false,
+  "extra": {
+   "query": "post-quantum cryptography webinar 2026 register",
+   "snippet": "Nov 4, 2026 · This session provides a practical, business-aligned introduction to Post-Quantum Cryptography (PQC) for security and risk leaders.",
+   "engine": "ddg",
+   "llm_relevance": 9,
+   "llm_extracted": true
+  },
+  "id": "90ee8b5a930292c8"
+ },
+ {
   "title": "Register to Join Our Upcoming Webinars and Events",
   "url": "https://www.metricstream.com/about-us/events.htm",
   "category": "merkez-bankaciligi",
@@ -603,27 +333,6 @@
   "needs_review": false,
   "extra": {},
   "id": "0599aefc0316efb0"
- },
- {
-  "title": "Anasayfa | Türkiye Yapay Zeka Zirvesi 2026",
-  "url": "https://zirve.turkiye.ai/",
-  "category": "genel-bt",
-  "source": "ddg-kesif",
-  "start_date": "2026-11-11",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-11-16",
-  "needs_review": false,
-  "extra": {
-   "query": "teknoloji zirvesi 2026 İstanbul kayıt",
-   "snippet": "Sıkça Sorulan Sorular Türkiye Yapay Zeka Zirvesi 2026 ne zaman ve nerede gerçekleşecek? Türkiye Yapay Zeka Zirvesi 2026, 11-12 Kasım tarihlerinde Wyndham Grand Levent’te ve online olarak gerçekleşecek",
-   "engine": "ddg",
-   "llm_relevance": 9,
-   "llm_extracted": true
-  },
-  "id": "69d8dbb435a862f5"
  },
  {
   "title": "Events / Startups.watch",
@@ -845,27 +554,6 @@
   "id": "e1d91b442772eac0"
  },
  {
-  "title": "Etkinlik Takvimi — Protokol - Protokol Yönetim Sistemi",
-  "url": "https://www.protokol.org.tr/etkinlikler",
-  "category": "genel-bt",
-  "source": "ddg-kesif",
-  "start_date": "2026-11-19",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-11-16",
-  "needs_review": false,
-  "extra": {
-   "query": "site:protokol.org.tr etkinlik teknoloji yapay zeka",
-   "snippet": "Apr 10, 2026 · Türkiye Yapay Zeka Zirvesi 2026 19 Kasım 2026 - 20 Kasım Wyndham Grand Levent, İstanbul Detay Gör",
-   "engine": "ddg",
-   "llm_relevance": 8,
-   "llm_extracted": true
-  },
-  "id": "8deba2d8e8774a1c"
- },
- {
   "title": "API Conference Berlin",
   "url": "https://apiconference.net/berlin",
   "category": "siber-guvenlik",
@@ -909,6 +597,21 @@
   "needs_review": false,
   "extra": {},
   "id": "bb9ebfb692314aff"
+ },
+ {
+  "title": "BBT Coffe Talk",
+  "url": "https://kommunity.com/bursa-bilisim-toplulugu/events/bbt-coffe-talk-09544709",
+  "category": "yapay-zeka",
+  "source": "kommunity",
+  "start_date": "2026-11-24",
+  "end_date": null,
+  "city": "Petresso - Odunluk",
+  "country": "Türkiye",
+  "online": false,
+  "first_seen": "2026-11-23",
+  "needs_review": false,
+  "extra": {},
+  "id": "28f8361bd007dabc"
  },
  {
   "title": "Big Data Europe",
@@ -1109,6 +812,27 @@
   "id": "2943c131a33c4b33"
  },
  {
+  "title": "SDMx Experts Workshop 2026 · sdmx.io",
+  "url": "https://www.sdmx.io/event/2026-sdmx-experts-meeting/",
+  "category": "merkez-bankaciligi",
+  "source": "ddg-kesif",
+  "start_date": "2026-11-30",
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-11-23",
+  "needs_review": false,
+  "extra": {
+   "query": "SDMX conference workshop 2026",
+   "snippet": "The event will start with four days of main sessions from 30 November to 3 December 2026 and will conclude with one day of SDMx capacity building (training) for in-person participants only on Friday 4",
+   "engine": "ddg",
+   "llm_relevance": 6,
+   "llm_extracted": true
+  },
+  "id": "3f95ab569461f9f1"
+ },
+ {
   "title": "GITEX Global 2026 (+ GITEX Scale Summit, Ai Everything)",
   "url": "https://www.gitex.com/",
   "category": "yapay-zeka",
@@ -1145,25 +869,25 @@
   "id": "1d2ed324f5ea2100"
  },
  {
-  "title": "Etkinlikler | Bilişim Zirvesi",
-  "url": "https://bilisimzirvesi.com.tr/guncel-etkinlikler",
-  "category": "genel-bt",
+  "title": "TEK - Conferences",
+  "url": "https://tek.org.tr/conference/smtea-2026",
+  "category": "yapay-zeka",
   "source": "ddg-kesif",
-  "start_date": "2026-12-15",
+  "start_date": "2026-12-11",
   "end_date": null,
   "city": null,
   "country": null,
   "online": false,
-  "first_seen": "2026-11-16",
+  "first_seen": "2026-11-23",
   "needs_review": false,
   "extra": {
-   "query": "teknoloji zirvesi 2026 İstanbul kayıt",
-   "snippet": "Nov 5, 2026 · 15 Aralık 2026 / Salı / 09:00 Bilişim Zirvesi'26 Wyndham Grand, Levent Kayıt için tıklayınız. DEVAMINI OKU 15 Aralık 2026 / Salı / 17:00 Teknoloji Kaptanları 9 İstanbul Kayıt için tıklay",
+   "query": "yapay zeka konferansı 2026 İstanbul Ankara",
+   "snippet": "Türkiye Ekonomi Kurumu (TEK) Yapay Zeka ve İktisat Eğitimi Sempozyumu 11 Aralık 2026 TOBB ETÜ - TEPAV, Ankara, Türkiye Sempozyum 2026",
    "engine": "ddg",
-   "llm_relevance": 7,
+   "llm_relevance": 8,
    "llm_extracted": true
   },
-  "id": "35f5ba5efdb16e44"
+  "id": "7b3166d9cf11e45d"
  },
  {
   "title": "TRAI Meet-Up (aylık yapay zeka buluşması)",
@@ -1194,6 +918,21 @@
   "needs_review": false,
   "extra": {},
   "id": "d21c806e48e2e195"
+ },
+ {
+  "title": "M365 Con",
+  "url": "https://m365con.net",
+  "category": "genel-bt",
+  "source": "confstech",
+  "start_date": "2027-01-11",
+  "end_date": "2027-01-21",
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-11-23",
+  "needs_review": false,
+  "extra": {},
+  "id": "a52206265561fc2e"
  },
  {
   "title": "TRAI Meet-Up (aylık yapay zeka buluşması)",
@@ -1277,6 +1016,24 @@
   "id": "d48909b23363ad0a"
  },
  {
+  "title": "Nvidia GTC",
+  "url": "https://www.techmeme.com/r2/www.nvidia.com_gtc_-3dLqJuFd.htm",
+  "category": "genel-bt",
+  "source": "techmeme-events",
+  "start_date": "2027-03-15",
+  "end_date": "2027-03-18",
+  "city": "San Jose",
+  "country": "United States",
+  "online": true,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "date_raw": "Mar 15-18",
+   "llm_relevance": 7
+  },
+  "id": "d30ac6ab08562a5c"
+ },
+ {
   "title": "5th IFC workshop on \"Data science in central banking\" | Bank ...",
   "url": "https://www.bis.org/events/20270323-5th-ifc-workshop-data-science-central-banking",
   "category": "merkez-bankaciligi",
@@ -1296,6 +1053,21 @@
    "llm_extracted": true
   },
   "id": "ca367a17725f0959"
+ },
+ {
+  "title": "betterCode() ABAP",
+  "url": "https://abap.bettercode.eu",
+  "category": "genel-bt",
+  "source": "confstech",
+  "start_date": "2027-04-14",
+  "end_date": "2027-04-14",
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-11-23",
+  "needs_review": false,
+  "extra": {},
+  "id": "e379efbe6f2b949a"
  },
  {
   "title": "Java Day Istanbul",
@@ -1718,6 +1490,24 @@
    "snippet": "March 26, 2026 - 2017 yılından bu yana her ayın üçüncü çarşambası düzenlediğimiz TRAI Meet-Up serisinin 103’üncüsünü, 25 Mart 2026 tarihinde gerçekleştirdik. Bu ayki buluşmamızda, “Fiziksel Dünyada Ya"
   },
   "id": "9dd12613401e1205"
+ },
+ {
+  "title": "11th Cybersecurity Standardisation Conference",
+  "url": "https://www.enisa.europa.eu/events/11th-cybersecurity-standardisation-conference",
+  "category": "siber-guvenlik",
+  "source": "enisa-events",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "date_raw": "27 Apr 2027",
+   "llm_relevance": 7
+  },
+  "id": "5a3dcd1389734095"
  },
  {
   "title": "11th eHealth Security Conference",
@@ -2589,6 +2379,26 @@
   "id": "11906baeae0037c5"
  },
  {
+  "title": "AI Events in Istanbul · Luma",
+  "url": "https://luma.com/discover/istanbul/ai",
+  "category": "yapay-zeka",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "query": "lu.ma Istanbul AI meetup etkinlik",
+   "snippet": "3 days ago · Discover upcoming AI events in Istanbul. Browse what’s happening and subscribe to stay up-to-date.",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "6314f8043742b226"
+ },
+ {
   "title": "AI Governance Online (AIGov Online) 2026 | Free Virtual ...",
   "url": "https://aigovconference.com/",
   "category": "ai-governance",
@@ -2754,6 +2564,26 @@
    "llm_relevance": 7
   },
   "id": "dd1d83f18bfdb9ab"
+ },
+ {
+  "title": "AI Meetup | Meetup",
+  "url": "https://www.meetup.com/istanbul-ai-meetup/",
+  "category": "yapay-zeka",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "query": "lu.ma Istanbul AI meetup etkinlik",
+   "snippet": "By joining the group, you gain access to current developments in the AI landscape and modern working processes, while becoming part of an ongoing journey of learning, adaptation, and transformation.",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "6fca887160ebe836"
  },
  {
   "title": "AI Security Webinar - On-Demand AI Security",
@@ -3162,6 +2992,26 @@
   "id": "89b93d40e43abe05"
  },
  {
+  "title": "Anasayfa | Türkiye Yapay Zeka Zirvesi 2026",
+  "url": "https://zirve.turkiye.ai/",
+  "category": "genel-bt",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "query": "teknoloji zirvesi 2026 İstanbul kayıt",
+   "snippet": "Kimler katılmalı? Kurumsal liderler, teknoloji ekipleri, girişimler, yatırımcılar, kamu temsilcileri, akademi dünyası ve yapay zeka ekosistemini yakından takip etmek isteyen herkes zirveye katılabilir",
+   "engine": "ddg",
+   "llm_relevance": 9
+  },
+  "id": "69d8dbb435a862f5"
+ },
+ {
   "title": "Anasayfa | Türkiye Yapay Zeka İnisiyatifi",
   "url": "https://turkiye.ai/",
   "category": "yapay-zeka",
@@ -3465,6 +3315,23 @@
   "id": "fd03a650a8b5959a"
  },
  {
+  "title": "Behind the Tabletop: What a Hospital Ransomware Exercise Can Teach Us About SOC Readiness",
+  "url": "https://www.brighttalk.com/webcast/288/676643",
+  "category": "siber-guvenlik",
+  "source": "brighttalk-infosec",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 6
+  },
+  "id": "3da92825f980e2de"
+ },
+ {
   "title": "Best Data Center Conferences in 2026: Which one to go to?",
   "url": "https://percepture.com/data-centers-insights/best-data-center-conferences/",
   "category": "veri-merkezi",
@@ -3537,26 +3404,6 @@
   "id": "6e0d8fb64c6ffdb3"
  },
  {
-  "title": "Bilet Al | Türkiye Yapay Zeka Zirvesi 2026",
-  "url": "https://zirve.turkiye.ai/bilet-al/",
-  "category": "genel-bt",
-  "source": "ddg-kesif",
-  "start_date": null,
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-11-16",
-  "needs_review": true,
-  "extra": {
-   "query": "teknoloji zirvesi 2026 İstanbul kayıt",
-   "snippet": "5 days ago · Yapay zeka yalnızca bir teknoloji değil; iş dünyasını, sektörleri ve süreçleri dönüştüren bir devrim. Bu devrimin nabzı bu yıl da Türkiye Yapay Zeka Zirvesi’nde atacak! Türkiye Yapay Zeka",
-   "engine": "ddg",
-   "llm_relevance": 9
-  },
-  "id": "29fe618960a9168a"
- },
- {
   "title": "Black Hat USA 2026 | Financial Threat Summit",
   "url": "https://blackhat.com/us-26/financial-threat-summit.html",
   "category": "siber-guvenlik",
@@ -3612,6 +3459,23 @@
    "llm_relevance": 6
   },
   "id": "018ceb0308fabfe4"
+ },
+ {
+  "title": "Breaking the Glass Firewall: The Unwritten Lessons of Becoming a CISO",
+  "url": "https://www.brighttalk.com/webcast/288/676645",
+  "category": "siber-guvenlik",
+  "source": "brighttalk-infosec",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 6
+  },
+  "id": "c5f7ab51ab803a59"
  },
  {
   "title": "BrightTALK - Discover and learn with the world’s brightest...",
@@ -4257,6 +4121,23 @@
   "id": "98b19b96c74738ab"
  },
  {
+  "title": "CyberPhysical CyberSecurity",
+  "url": "https://www.brighttalk.com/webcast/288/677764",
+  "category": "siber-guvenlik",
+  "source": "brighttalk-infosec",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 7
+  },
+  "id": "5ff724a203707ab6"
+ },
+ {
   "title": "Cybersecurity Conferences 2026 - 2027 | Over 3.4K Events | Concise AC",
   "url": "https://translate.google.com/translate?u=https://infosec-conferences.com/&hl=tr&sl=en&tl=tr&client=srp",
   "category": "siber-guvenlik",
@@ -4516,6 +4397,26 @@
   "id": "66fc9f0164ce643f"
  },
  {
+  "title": "Data Center İstanbul 2026 – DC Network Türkiye",
+  "url": "https://dcnetworkturkiye.com/blogs/blog/dci-2026",
+  "category": "veri-merkezi",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": false,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "query": "veri merkezi etkinlik 2026 Türkiye",
+   "snippet": "Türkiye'nin finans, sağlık, üretim ve telekom gibi dev sektörlerinden karar vericileri ve IT profesyonellerini buluşturan Data Center İstanbul, veri merkezi operasyonlarında yeni nesil teknolojilerin ",
+   "engine": "ddg",
+   "llm_relevance": 9
+  },
+  "id": "0fa3f0280567fad1"
+ },
+ {
   "title": "Data Centre Events Calendar 2026",
   "url": "https://dataxconnect.com/insights-data-centre-events-calendar-2026/",
   "category": "veri-merkezi",
@@ -4641,6 +4542,24 @@
   "id": "665862a16822dc0d"
  },
  {
+  "title": "Digital money summit 2027",
+  "url": "https://www.omfif.org/meetings/digital-money-summit-2027/",
+  "category": "merkez-bankaciligi",
+  "source": "omfif-events",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "date_raw": "18 May 2027",
+   "llm_relevance": 6
+  },
+  "id": "9f4aba7795bbb106"
+ },
+ {
   "title": "Digitally Evolving Credit Unions: A Business Case for Automation",
   "url": "https://www.brighttalk.com/webcast/15321/473400",
   "category": "yapay-zeka",
@@ -4748,26 +4667,6 @@
   "id": "75bbdfcc1c7b9946"
  },
  {
-  "title": "ETSI - ETSI/IQC Quantum Safe Cryptography Conference 2026",
-  "url": "https://www.etsi.org/events/2592-etsi-iqc-qsc-conference-2026?highlight=WyJvdXIiLCInb3VyIiwicmVjZW50Iiwib3VyIHJlY2VudCJd",
-  "category": "kuantum",
-  "source": "ddg-kesif",
-  "start_date": null,
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-11-16",
-  "needs_review": true,
-  "extra": {
-   "query": "ETSI IQC quantum safe cryptography workshop 2026",
-   "snippet": "ETSI/IQC Quantum Safe Cryptography Event 2026 Get ready! ETSI and the Institute for Quantum Computing organize the 2026 edition of their joint event, the ETSI/IQC Quantum Safe Cryptography Conference.",
-   "engine": "ddg",
-   "llm_relevance": 9
-  },
-  "id": "f107df43c5e896e5"
- },
- {
   "title": "ETSI/IQC Quantum Safe Cryptography Conference 2026",
   "url": "https://www.uscybersecurity.net/event/etsi-iqc-quantum-safe-cryptography-conference-2026/",
   "category": "kuantum",
@@ -4821,6 +4720,26 @@
    "snippet": "The edge data center market is expected to surpass $300 billion in value by 2026, but what’s driving this rapid growth? Emma Woollacott's avatar."
   },
   "id": "77f05407f4a8a83d"
+ },
+ {
+  "title": "EmTech AI 2027 in Cambridge, MA",
+  "url": "https://event.technologyreview.com/emtech-ai-2026",
+  "category": "yapay-zeka",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": false,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "query": "site:technologyreview.com EmTech 2026",
+   "snippet": "Held on MIT’s iconic campus, the innovation playground where ideas become reality, EmTech AI delivers trusted, researched guidance from MIT Technology Review’s editorial team.",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "4a6518847daf9108"
  },
  {
   "title": "EmTech Future 2026 in Cambridge, MA",
@@ -4948,26 +4867,6 @@
    "snippet": "9 views • Aug 7, 2026 • Data Centre Podcast. AI is driving unprecedented demand for data centre capacity, but scaling the infrastructure behind it requires more than power, land and technology. Accord"
   },
   "id": "60327dad21a67665"
- },
- {
-  "title": "Etkinlik - FinTech İstanbul",
-  "url": "https://fintechistanbul.org/category/etkinlik/",
-  "category": "merkez-bankaciligi",
-  "source": "ddg-kesif",
-  "start_date": null,
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-11-16",
-  "needs_review": true,
-  "extra": {
-   "query": "FinTech İstanbul etkinlik duyuru",
-   "snippet": "İstanbul’da gerçekleşen Central Bank Payments Conference kapsamında, Inted Ltd Genel Müdürü ve FinTech İstanbul Akademi eğitmeni Haluk İnanmış ile keyifli bir söyleşi gerçekleştirdik.",
-   "engine": "ddg",
-   "llm_relevance": 6
-  },
-  "id": "3322aa4c3faf4fb1"
  },
  {
   "title": "Etkinlikler | Bilişim Zirvesi",
@@ -6635,24 +6534,24 @@
   "id": "b704fa7902bf29df"
  },
  {
-  "title": "ISC Türkiye 2026 Bilgi Güvenliği Konferansı | Vinu Digital",
-  "url": "https://vinu.com.tr/tr/etkinlikler/isc-turkiye-2026-bilgi-guvenligi-ve-kriptoloji-konferansi",
+  "title": "IIA Cybersecurity Virtual Conference",
+  "url": "https://www.theiia.org/en/events/conference/virtual-conferences/cybersecurity-virtual-conference/",
   "category": "siber-guvenlik",
   "source": "ddg-kesif",
   "start_date": null,
   "end_date": null,
   "city": null,
   "country": null,
-  "online": false,
-  "first_seen": "2026-11-16",
+  "online": true,
+  "first_seen": "2026-11-23",
   "needs_review": true,
   "extra": {
-   "query": "siber güvenlik konferansı 2026 Türkiye",
-   "snippet": "Vinu Digital, ISC Türkiye 2026'ya katılarak siber güvenlik, kriptoloji ve güvenli dijital altyapı alanlarındaki gelişmeleri Ankara'da takip etti.",
+   "query": "cybersecurity financial sector webinar 2026",
+   "snippet": "Whether you're assessing cyber controls, evaluating technology risk, advising leadership, or building your understanding of this rapidly evolving risk area, the Cybersecurity Virtual Conference offers",
    "engine": "ddg",
-   "llm_relevance": 9
+   "llm_relevance": 7
   },
-  "id": "6f63bc2627814d9e"
+  "id": "398d7c406a1f61c1"
  },
  {
   "title": "ISC Türkiye 2026 Hakkında – ISC Türkiye - iscturkiye.com",
@@ -6782,6 +6681,23 @@
   "id": "507af6f6c222495e"
  },
  {
+  "title": "Identity Is the New Front Line: Rethinking IAM for AI Agents",
+  "url": "https://www.brighttalk.com/webcast/288/678084",
+  "category": "siber-guvenlik",
+  "source": "brighttalk-infosec",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 8
+  },
+  "id": "7be10054def4d9b5"
+ },
+ {
   "title": "Identity Is the New Perimeter: Defend Against the Authentication-First Attack",
   "url": "https://www.brighttalk.com/webcast/288/677227",
   "category": "siber-guvenlik",
@@ -6888,6 +6804,26 @@
   "id": "47ce765d8ea308c9"
  },
  {
+  "title": "Istanbul Fintech Week 2026 - Fintech Zone İstanbul",
+  "url": "https://fintech.zone/events/istanbul-fintech-week-2026/",
+  "category": "merkez-bankaciligi",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "query": "FinTech İstanbul etkinlik duyuru",
+   "snippet": "Dec 1, 2025 · Istanbul Fintech Week (IFW), finansal teknoloji — yani fintek — ekosistemini Türkiye’de ve EMEA bölgesinde bir araya getiren en önemli etkinliklerden biridir. Öne çıkanlar: IFW, bankalar",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "b97da7994db4bfab"
+ },
+ {
   "title": "Istanbul Fintech Week 2026 | Smart, Embedded, and Tokenized",
   "url": "https://istanbulfintechweek.com/",
   "category": "merkez-bankaciligi",
@@ -6906,6 +6842,26 @@
    "llm_relevance": 7
   },
   "id": "767dfb85271e656e"
+ },
+ {
+  "title": "Istanbul, TR içinde Etkinlikler & Gruplar Bulun - Meetup",
+  "url": "https://www.meetup.com/tr-TR/find/tr--istanbul/technology/",
+  "category": "yapay-zeka",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "query": "lu.ma Istanbul AI meetup etkinlik",
+   "snippet": "Istanbul, TR içinde gruplar bulun ve ilgi alanlarınızı paylaşan insanlarla bağlantı kurun. Şimdi katılın, çevrimiçi veya yüz yüze etkinliklere katılın.",
+   "engine": "ddg",
+   "llm_relevance": 6
+  },
+  "id": "d25ccf0dddd3ae72"
  },
  {
   "title": "JVI: Central Banking in the Age of Artificial Intelligence",
@@ -8292,6 +8248,26 @@
    "llm_relevance": 6
   },
   "id": "0b36fda1a23b5f96"
+ },
+ {
+  "title": "SDMX Experts Workshop 2026",
+  "url": "https://www.sdmxexperts2026.org/",
+  "category": "merkez-bankaciligi",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "query": "SDMX conference workshop 2026",
+   "snippet": "The Workshop is a biannual event that brings together SDMx experts from national statistical offices, central banks, international organisations and the private sector, who implement and make use of t",
+   "engine": "ddg",
+   "llm_relevance": 6
+  },
+  "id": "299287a5b1a91811"
  },
  {
   "title": "SECONF'26 — Ulusal Siber Güvenlik Konferansı",
@@ -10251,6 +10227,26 @@
    "llm_relevance": 6
   },
   "id": "bb84cc664c28af5f"
+ },
+ {
+  "title": "Webinar: Annual Data Center Outages Analysis 2026",
+  "url": "https://uptimeinstitute.com/webinars/webinar-annual-data-center-outages-analysis-2026",
+  "category": "veri-merkezi",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-11-23",
+  "needs_review": true,
+  "extra": {
+   "query": "data center infrastructure webinar 2026",
+   "snippet": "While infrastructure design and resiliency frameworks have improved in many cases, the complexity of modern architectures continues to present new risks that operators must actively manage. Uptime Int",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "3d92bfe895331420"
  },
  {
   "title": "Webinar: Five Data Center Predictions for 2026 - Uptime Institute",
