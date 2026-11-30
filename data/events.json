@@ -1,148 +1,5 @@
 [
  {
-  "title": "Vector in Databases",
-  "url": "https://buildevcon.com/events/vector-in-databases",
-  "category": "genel-bt",
-  "source": "confstech",
-  "start_date": "2026-10-24",
-  "end_date": "2026-10-24",
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-09-21",
-  "needs_review": false,
-  "extra": {},
-  "id": "63aea846427cb03b"
- },
- {
-  "title": "AI | October 25-27, 2026 | New York City - IQT Conference",
-  "url": "https://iqtevent.com/quantumai/",
-  "category": "kuantum",
-  "source": "ddg-kesif",
-  "start_date": "2026-10-25",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-08-19",
-  "needs_review": false,
-  "extra": {
-   "query": "site:thequantuminsider.com event OR conference",
-   "snippet": "EVERYONE BUILDING QUANTUM + AI WILL BE IN NEW YORK CITY THIS OCTOBER! IQT’s flagship conference, Q+AI 2026 (3.0), is the leading event worldwide devoted to the convergence of quantum computing and art",
-   "llm_relevance": 9,
-   "llm_extracted": true
-  },
-  "id": "ab21fa33aac1b0e0"
- },
- {
-  "title": "Quantum + AI | October 25-27, 2026 | New York City",
-  "url": "https://iqtevent.com/quantumai/register/",
-  "category": "kuantum",
-  "source": "ddg-kesif",
-  "start_date": "2026-10-25",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": null,
-  "first_seen": "2026-09-21",
-  "needs_review": false,
-  "extra": {
-   "query": "site:iqtevent.com",
-   "snippet": "Be part of IQT’s first QUANTUM + AI conference and exhibition covering the coming revolution of combining quantum computing with Artificial Intelligence (AI).",
-   "engine": "ddg",
-   "llm_relevance": 8,
-   "llm_extracted": true
-  },
-  "id": "f2db35776a4af66b"
- },
- {
-  "title": "Quantum + AI | October 25-27, 2026 | New York City",
-  "url": "https://iqtevent.com/register/",
-  "category": "kuantum",
-  "source": "ddg-kesif",
-  "start_date": "2026-10-25",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-09-28",
-  "needs_review": false,
-  "extra": {
-   "query": "site:iqtevent.com",
-   "snippet": "Early Bird Registration: Q+AI–3.0, October 25-27, 2026 | PQC+IQT, October 25-26, 2026",
-   "engine": "ddg",
-   "llm_relevance": 8,
-   "llm_extracted": true
-  },
-  "id": "46785f3dcd056bae"
- },
- {
-  "title": "The ACS/IEEE 23rd International Conference on Computer Systems and Applications",
-  "url": "https://aiccsa.net/AICCSA2026",
-  "category": "genel-bt",
-  "source": "confstech",
-  "start_date": "2026-10-26",
-  "end_date": "2026-10-29",
-  "city": "Abu Dhabi",
-  "country": "United Arab Emirates",
-  "online": true,
-  "first_seen": "2026-08-14",
-  "needs_review": false,
-  "extra": {},
-  "id": "9fbb5fd1e1cac9c5"
- },
- {
-  "title": "BBT English Speaking Club",
-  "url": "https://kommunity.com/bursa-bilisim-toplulugu/events/bbt-english-speaking-club-3afc25b6",
-  "category": "yapay-zeka",
-  "source": "kommunity",
-  "start_date": "2026-10-27",
-  "end_date": null,
-  "city": "Petresso - Odunluk",
-  "country": "Türkiye",
-  "online": false,
-  "first_seen": "2026-10-26",
-  "needs_review": false,
-  "extra": {},
-  "id": "f45a2bac229a1e68"
- },
- {
-  "title": "AI governance starts with your data: Building the evidence ...",
-  "url": "https://iapp.org/resources/article/ai-governance-starts-with-your-data-building-the-evidence-the-eu-ai-act-and-new-us-rules-expect",
-  "category": "ai-governance",
-  "source": "ddg-kesif",
-  "start_date": "2026-10-28",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-11-09",
-  "needs_review": false,
-  "extra": {
-   "query": "site:iapp.org web conference AI governance",
-   "snippet": "Oct 28, 2026 · This session examines what the EU AI Act and U.S. state laws require of the data behind AI, and why AI governance programs stall without a current, classified data inventory.",
-   "engine": "ddg",
-   "llm_relevance": 7,
-   "llm_extracted": true
-  },
-  "id": "1fa1385bb4c48341"
- },
- {
-  "title": "29 Ekim Cumhuriyet Bayramı Özel: Gökyüzü Teknoloji Şenliği",
-  "url": "https://kommunity.com/techistanbul/events/29-ekim-cumhuriyet-bayrami-ozel-gokyuzu-teknoloji-senligi-c50e198b",
-  "category": "yapay-zeka",
-  "source": "kommunity",
-  "start_date": "2026-10-29",
-  "end_date": null,
-  "city": "Tech Istanbul | Şişhane",
-  "country": "Türkiye",
-  "online": false,
-  "first_seen": "2026-10-12",
-  "needs_review": false,
-  "extra": {},
-  "id": "4d785735aae8c9de"
- },
- {
   "title": "29 Ekim Cumhuriyet Bayramı Özel: 3D Tasarım ve Üretim Atölyesi",
   "url": "https://kommunity.com/techistanbul/events/29-ekim-cumhuriyet-bayrami-ozel-3d-tasarim-ve-uretim-atolyesi-0c5e507a",
   "category": "yapay-zeka",
@@ -833,6 +690,36 @@
   "id": "3f95ab569461f9f1"
  },
  {
+  "title": "Bulut Altyapısı Tasarımı ve Yönetimi Atölyesi",
+  "url": "https://kommunity.com/techistanbul/events/bulut-altyapisi-tasarimi-ve-yonetimi-atolyesi-e6dfa6ac",
+  "category": "yapay-zeka",
+  "source": "kommunity",
+  "start_date": "2026-12-01",
+  "end_date": null,
+  "city": null,
+  "country": "Türkiye",
+  "online": true,
+  "first_seen": "2026-11-30",
+  "needs_review": false,
+  "extra": {},
+  "id": "4a0a41acd82abcbd"
+ },
+ {
+  "title": "AI Çağında Yeni Nesil Kullanıcı Deneyimi",
+  "url": "https://kommunity.com/techistanbul/events/ai-caginda-yeni-nesil-kullanici-deneyimi-78a99296",
+  "category": "yapay-zeka",
+  "source": "kommunity",
+  "start_date": "2026-12-03",
+  "end_date": null,
+  "city": "Tech Istanbul | Şişhane",
+  "country": "Türkiye",
+  "online": false,
+  "first_seen": "2026-11-30",
+  "needs_review": false,
+  "extra": {},
+  "id": "da364200f99c8bda"
+ },
+ {
   "title": "GITEX Global 2026 (+ GITEX Scale Summit, Ai Everything)",
   "url": "https://www.gitex.com/",
   "category": "yapay-zeka",
@@ -846,6 +733,21 @@
   "needs_review": false,
   "extra": {},
   "id": "a716134b8dced821"
+ },
+ {
+  "title": "Yatırım Arayan Değil, Yatırımcının Aradığı Girişim Olmak",
+  "url": "https://kommunity.com/techistanbul/events/yatirim-arayan-degil-yatirimcinin-aradigi-girisim-olmak-5f4b768f",
+  "category": "yapay-zeka",
+  "source": "kommunity",
+  "start_date": "2026-12-07",
+  "end_date": null,
+  "city": "Tech Istanbul | Şişli",
+  "country": "Türkiye",
+  "online": false,
+  "first_seen": "2026-11-30",
+  "needs_review": false,
+  "extra": {},
+  "id": "cefbe19080902f64"
  },
  {
   "title": "Webinar: Every rail, every millisecond: Rethinking payments risk",
@@ -869,25 +771,19 @@
   "id": "1d2ed324f5ea2100"
  },
  {
-  "title": "TEK - Conferences",
-  "url": "https://tek.org.tr/conference/smtea-2026",
+  "title": "Şehrin Geleceğini Kodla: Yapay Zekâ Hackathonu",
+  "url": "https://kommunity.com/techistanbul/events/sehrin-gelecegini-kodla-yapay-zeka-hackathonu-985868cf",
   "category": "yapay-zeka",
-  "source": "ddg-kesif",
-  "start_date": "2026-12-11",
+  "source": "kommunity",
+  "start_date": "2026-12-12",
   "end_date": null,
-  "city": null,
-  "country": null,
+  "city": "Tech Istanbul | Kayışdağı",
+  "country": "Türkiye",
   "online": false,
-  "first_seen": "2026-11-23",
+  "first_seen": "2026-11-30",
   "needs_review": false,
-  "extra": {
-   "query": "yapay zeka konferansı 2026 İstanbul Ankara",
-   "snippet": "Türkiye Ekonomi Kurumu (TEK) Yapay Zeka ve İktisat Eğitimi Sempozyumu 11 Aralık 2026 TOBB ETÜ - TEPAV, Ankara, Türkiye Sempozyum 2026",
-   "engine": "ddg",
-   "llm_relevance": 8,
-   "llm_extracted": true
-  },
-  "id": "7b3166d9cf11e45d"
+  "extra": {},
+  "id": "e4e11ef6c8223098"
  },
  {
   "title": "TRAI Meet-Up (aylık yapay zeka buluşması)",
@@ -918,6 +814,51 @@
   "needs_review": false,
   "extra": {},
   "id": "d21c806e48e2e195"
+ },
+ {
+  "title": "Hebocon: Kusurlu Robotlar Arenası",
+  "url": "https://kommunity.com/techistanbul/events/hebocon-kusurlu-robotlar-arenasi-d3df3b95",
+  "category": "yapay-zeka",
+  "source": "kommunity",
+  "start_date": "2026-12-19",
+  "end_date": null,
+  "city": "Tech Istanbul | Kayışdağı",
+  "country": "Türkiye",
+  "online": false,
+  "first_seen": "2026-11-30",
+  "needs_review": false,
+  "extra": {},
+  "id": "f9183f4c98c109dc"
+ },
+ {
+  "title": "Minik Mucitler: Yapay Zekâ ile Ürün Atölyesi",
+  "url": "https://kommunity.com/techistanbul/events/minik-mucitler-yapay-zeka-ile-urun-atolyesi-968bdf06",
+  "category": "yapay-zeka",
+  "source": "kommunity",
+  "start_date": "2026-12-19",
+  "end_date": null,
+  "city": "Tech Istanbul | Küçükçekmece",
+  "country": "Türkiye",
+  "online": false,
+  "first_seen": "2026-11-30",
+  "needs_review": false,
+  "extra": {},
+  "id": "c0449964a134f97a"
+ },
+ {
+  "title": "Python ile Hızlı Kodlama",
+  "url": "https://kommunity.com/techistanbul/events/python-ile-hizli-kodlama-4f316689",
+  "category": "yapay-zeka",
+  "source": "kommunity",
+  "start_date": "2026-12-19",
+  "end_date": null,
+  "city": "Tech Istanbul | Şişli",
+  "country": "Türkiye",
+  "online": false,
+  "first_seen": "2026-11-30",
+  "needs_review": false,
+  "extra": {},
+  "id": "33d803aef0f6f221"
  },
  {
   "title": "M365 Con",
@@ -4397,26 +4338,6 @@
   "id": "66fc9f0164ce643f"
  },
  {
-  "title": "Data Center İstanbul 2026 – DC Network Türkiye",
-  "url": "https://dcnetworkturkiye.com/blogs/blog/dci-2026",
-  "category": "veri-merkezi",
-  "source": "ddg-kesif",
-  "start_date": null,
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-11-23",
-  "needs_review": true,
-  "extra": {
-   "query": "veri merkezi etkinlik 2026 Türkiye",
-   "snippet": "Türkiye'nin finans, sağlık, üretim ve telekom gibi dev sektörlerinden karar vericileri ve IT profesyonellerini buluşturan Data Center İstanbul, veri merkezi operasyonlarında yeni nesil teknolojilerin ",
-   "engine": "ddg",
-   "llm_relevance": 9
-  },
-  "id": "0fa3f0280567fad1"
- },
- {
   "title": "Data Centre Events Calendar 2026",
   "url": "https://dataxconnect.com/insights-data-centre-events-calendar-2026/",
   "category": "veri-merkezi",
@@ -4720,26 +4641,6 @@
    "snippet": "The edge data center market is expected to surpass $300 billion in value by 2026, but what’s driving this rapid growth? Emma Woollacott's avatar."
   },
   "id": "77f05407f4a8a83d"
- },
- {
-  "title": "EmTech AI 2027 in Cambridge, MA",
-  "url": "https://event.technologyreview.com/emtech-ai-2026",
-  "category": "yapay-zeka",
-  "source": "ddg-kesif",
-  "start_date": null,
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-11-23",
-  "needs_review": true,
-  "extra": {
-   "query": "site:technologyreview.com EmTech 2026",
-   "snippet": "Held on MIT’s iconic campus, the innovation playground where ideas become reality, EmTech AI delivers trusted, researched guidance from MIT Technology Review’s editorial team.",
-   "engine": "ddg",
-   "llm_relevance": 7
-  },
-  "id": "4a6518847daf9108"
  },
  {
   "title": "EmTech Future 2026 in Cambridge, MA",
@@ -6036,6 +5937,24 @@
   "id": "5e8b95d76bcabd33"
  },
  {
+  "title": "Global Blockchain Policy Working Group report launch",
+  "url": "https://www.omfif.org/meetings/global-blockchain-policy-working-group-report-launch-landing-page/",
+  "category": "merkez-bankaciligi",
+  "source": "omfif-events",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-11-30",
+  "needs_review": true,
+  "extra": {
+   "date_raw": "26 January 2027",
+   "llm_relevance": 6
+  },
+  "id": "9bb0da3d6f7c4d20"
+ },
+ {
   "title": "Google",
   "url": "https://www.google.com/",
   "category": "merkez-bankaciligi",
@@ -6088,6 +6007,23 @@
    "snippet": "Static AI governance breaks the moment a new risk emerges. Your framework must evolve. Policy templates, roadmap, accountability tools, analyst support. Trusted in six regions. Drive Measurable Result"
   },
   "id": "e8f76d8aebcea19d"
+ },
+ {
+  "title": "Governing High-Risk AI in the Agentic AI Era",
+  "url": "https://www.brighttalk.com/webcast/288/680722",
+  "category": "siber-guvenlik",
+  "source": "brighttalk-infosec",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-11-30",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 8
+  },
+  "id": "278ff0306ef44289"
  },
  {
   "title": "HSBC Bank USA - BrightTALK",
