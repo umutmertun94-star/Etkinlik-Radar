@@ -1,182 +1,5 @@
 [
  {
-  "title": "29 Ekim Cumhuriyet Bayramı Özel: 3D Tasarım ve Üretim Atölyesi",
-  "url": "https://kommunity.com/techistanbul/events/29-ekim-cumhuriyet-bayrami-ozel-3d-tasarim-ve-uretim-atolyesi-0c5e507a",
-  "category": "yapay-zeka",
-  "source": "kommunity",
-  "start_date": "2026-10-31",
-  "end_date": null,
-  "city": "Tech Istanbul | Küçükçekmece",
-  "country": "Türkiye",
-  "online": false,
-  "first_seen": "2026-10-19",
-  "needs_review": false,
-  "extra": {},
-  "id": "28ab13dc158cdfc2"
- },
- {
-  "title": "29 Ekim Cumhuriyet Bayramı Özel: Kodlama ve Algoritmik Düşünce Eğitimi",
-  "url": "https://kommunity.com/techistanbul/events/29-ekim-cumhuriyet-bayrami-ozel-kodlama-ve-algoritmik-dusunce-egitimi-7cb8ba90",
-  "category": "yapay-zeka",
-  "source": "kommunity",
-  "start_date": "2026-10-31",
-  "end_date": null,
-  "city": "Tech Istanbul | Küçükçekmece",
-  "country": "Türkiye",
-  "online": false,
-  "first_seen": "2026-10-19",
-  "needs_review": false,
-  "extra": {},
-  "id": "6a8a3a55d3ce54f6"
- },
- {
-  "title": "AI DevCon NYC",
-  "url": "https://tessl.io/devcon",
-  "category": "siber-guvenlik",
-  "source": "confstech",
-  "start_date": "2026-11-02",
-  "end_date": "2026-11-04",
-  "city": "Brooklyn, NY",
-  "country": "U.S.A.",
-  "online": true,
-  "first_seen": "2026-09-21",
-  "needs_review": false,
-  "extra": {},
-  "id": "ae20b1a7967d7040"
- },
- {
-  "title": "Open Source Analytics Conference",
-  "url": "https://osacon.io",
-  "category": "yapay-zeka",
-  "source": "confstech",
-  "start_date": "2026-11-02",
-  "end_date": "2026-11-02",
-  "city": "San Francisco, CA",
-  "country": "U.S.A.",
-  "online": true,
-  "first_seen": "2026-08-12",
-  "needs_review": false,
-  "extra": {},
-  "id": "4c703e49a8bebb68"
- },
- {
-  "title": "Banking with AI (Webinar) - lba.org",
-  "url": "https://lba.org/LBA/LBA/Education/Event_Display.aspx?EventKey=BWAWNOV26",
-  "category": "merkez-bankaciligi",
-  "source": "ddg-kesif",
-  "start_date": "2026-11-04",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-10-05",
-  "needs_review": false,
-  "extra": {
-   "query": "central bank AI webinar 2026 register",
-   "snippet": "Date & Time November 4, 2026 10am-11am Registration Fees Member Fee: $150 per connection Non-Member Fee: $250 per connection Overview Join us for \"Banking with AI,\" an exclusive webinar exploring how ",
-   "engine": "ddg",
-   "llm_relevance": 7,
-   "llm_extracted": true
-  },
-  "id": "27ba42170bc1d77f"
- },
- {
-  "title": "FT Future of AI",
-  "url": "https://www.techmeme.com/r2/ai.live.ft.com_-NyqyCFLa.htm",
-  "category": "genel-bt",
-  "source": "techmeme-events",
-  "start_date": "2026-11-04",
-  "end_date": "2026-11-05",
-  "city": "London",
-  "country": "United Kingdom",
-  "online": true,
-  "first_seen": "2026-08-24",
-  "needs_review": true,
-  "extra": {
-   "date_raw": "Nov 4-5",
-   "llm_relevance": 7
-  },
-  "id": "7b67cc385338c990"
- },
- {
-  "title": "Q-Day is Coming: Are You Ready Post Quantum Cryptography? San ...",
-  "url": "https://www.sans.org/webcasts/sans-san-francisco-2026-q-day-is-coming-are-you-ready-post-quantum-cryptography",
-  "category": "kuantum",
-  "source": "ddg-kesif",
-  "start_date": "2026-11-04",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-11-23",
-  "needs_review": false,
-  "extra": {
-   "query": "post-quantum cryptography webinar 2026 register",
-   "snippet": "Nov 4, 2026 · This session provides a practical, business-aligned introduction to Post-Quantum Cryptography (PQC) for security and risk leaders.",
-   "engine": "ddg",
-   "llm_relevance": 9,
-   "llm_extracted": true
-  },
-  "id": "90ee8b5a930292c8"
- },
- {
-  "title": "Register to Join Our Upcoming Webinars and Events",
-  "url": "https://www.metricstream.com/about-us/events.htm",
-  "category": "merkez-bankaciligi",
-  "source": "ddg-kesif",
-  "start_date": "2026-11-04",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-09-14",
-  "needs_review": false,
-  "extra": {
-   "query": "central bank AI webinar 2026 register",
-   "snippet": "Nov 04, 2026, 7:30 am - Nov 05, a free, two-day virtual event exploring AI, risk, compliance, and cyber. Running November 4–5, 2026, Sep 15, 2026, 9:00 am -",
-   "engine": "ddg",
-   "llm_relevance": 7,
-   "llm_extracted": true
-  },
-  "id": "38a075a62827b196"
- },
- {
-  "title": "Plante Moran Financial Institutions: 2026 Industry Year-End ...",
-  "url": "https://www.plantemoran.com/explore-our-thinking/events/2026/11/2026-financial-services-industry-year-end-webinar",
-  "category": "siber-guvenlik",
-  "source": "ddg-kesif",
-  "start_date": "2026-11-05",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-11-16",
-  "needs_review": false,
-  "extra": {
-   "query": "cybersecurity financial sector webinar 2026",
-   "snippet": "Nov 5, 2026 · Join Plante Moran’s Financial Institutions Industry Year-End Webinar for accounting, AI, and cybersecurity insights to support year-end planning.",
-   "engine": "ddg",
-   "llm_relevance": 7,
-   "llm_extracted": true
-  },
-  "id": "d0c934b68ef7ed96"
- },
- {
-  "title": "AI Destekli Dijital Pazarlama Atölyesi",
-  "url": "https://kommunity.com/techistanbul/events/ai-destekli-dijital-pazarlama-atolyesi-19559dc2",
-  "category": "yapay-zeka",
-  "source": "kommunity",
-  "start_date": "2026-11-06",
-  "end_date": null,
-  "city": "Tech Istanbul | Kayışdağı",
-  "country": "Türkiye",
-  "online": false,
-  "first_seen": "2026-11-02",
-  "needs_review": false,
-  "extra": {},
-  "id": "af5e99bf8db3899e"
- },
- {
   "title": "Unhacked 360 Germany: FutureSec Summit",
   "url": "https://momentera.org/conference/unhacked-360-germany-futuresec-world-summit",
   "category": "siber-guvenlik",
@@ -247,6 +70,27 @@
   "needs_review": false,
   "extra": {},
   "id": "985aa1a312ac739b"
+ },
+ {
+  "title": "AI Governance in Action: Managing AI Risk with Resolver",
+  "url": "https://www.resolver.com/event/webinars/grc-ai-governance-customer-webinar-2026/",
+  "category": "ai-governance",
+  "source": "ddg-kesif",
+  "start_date": "2026-11-12",
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-07",
+  "needs_review": false,
+  "extra": {
+   "query": "AI governance webinar 2026 register",
+   "snippet": "Nov 12, 2026 · AI governance does not need to become a parallel program with disconnected processes and reporting. Join us on November 12, 2026 at 10 am ET/3 pm GMT for an exclusive Resolver customer ",
+   "engine": "ddg",
+   "llm_relevance": 8,
+   "llm_extracted": true
+  },
+  "id": "03d46d9d2edcf14b"
  },
  {
   "title": "Webinar Listings - UI/UX | Data Center Frontier",
@@ -705,6 +549,27 @@
   "id": "4a0a41acd82abcbd"
  },
  {
+  "title": "Preparing for Post-Quantum Cryptography: Webinar | PDI",
+  "url": "https://pditechnologies.com/events/preparing-for-post-quantum-cryptography/",
+  "category": "kuantum",
+  "source": "ddg-kesif",
+  "start_date": "2026-12-02",
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-07",
+  "needs_review": false,
+  "extra": {
+   "query": "post-quantum cryptography webinar 2026 register",
+   "snippet": "On December 2, 2026, the National Security Agency urged organizations to accelerate their move to post-quantum cryptography. At PDI, we believe moments like this are when customers need clear, practic",
+   "engine": "ddg",
+   "llm_relevance": 9,
+   "llm_extracted": true
+  },
+  "id": "a7cf21a3d4928158"
+ },
+ {
   "title": "AI Çağında Yeni Nesil Kullanıcı Deneyimi",
   "url": "https://kommunity.com/techistanbul/events/ai-caginda-yeni-nesil-kullanici-deneyimi-78a99296",
   "category": "yapay-zeka",
@@ -718,6 +583,27 @@
   "needs_review": false,
   "extra": {},
   "id": "da364200f99c8bda"
+ },
+ {
+  "title": "When Data Meet AI — 05.12.2026 / İstanbul",
+  "url": "https://whendatameet.ai/",
+  "category": "yapay-zeka",
+  "source": "ddg-kesif",
+  "start_date": "2026-12-05",
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": false,
+  "first_seen": "2026-12-07",
+  "needs_review": false,
+  "extra": {
+   "query": "kommunity.com yapay zeka etkinlik Ankara İstanbul",
+   "snippet": "2 days ago · Veri ve yapay zekâ buluşması. Haliç Üniversitesi 5. Levent, Küçük Konferans Salonu. Kapı açılışı 12:00, ilk oturum 13:00. Katılım ücretsiz.",
+   "engine": "ddg",
+   "llm_relevance": 9,
+   "llm_extracted": true
+  },
+  "id": "2445d206bd4fddda"
  },
  {
   "title": "GITEX Global 2026 (+ GITEX Scale Summit, Ai Everything)",
@@ -771,6 +657,42 @@
   "id": "1d2ed324f5ea2100"
  },
  {
+  "title": "Yatırım Arayan Değil, Yatırımcının Aradığı Girişim Olmak",
+  "url": "https://kommunity.com/techistanbul/events/yatirim-arayan-degil-yatirimcinin-aradigi-girisim-olmak-5f4b768f",
+  "category": "yapay-zeka",
+  "source": "kommunity",
+  "start_date": "2026-12-10",
+  "end_date": null,
+  "city": "Tech Istanbul | Şişli",
+  "country": "Türkiye",
+  "online": false,
+  "first_seen": "2026-12-07",
+  "needs_review": false,
+  "extra": {},
+  "id": "9dd7133a06f80981"
+ },
+ {
+  "title": "TEK - Conferences",
+  "url": "https://tek.org.tr/conference/smtea-2026",
+  "category": "yapay-zeka",
+  "source": "ddg-kesif",
+  "start_date": "2026-12-11",
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": false,
+  "first_seen": "2026-12-07",
+  "needs_review": false,
+  "extra": {
+   "query": "yapay zeka konferansı 2026 İstanbul Ankara",
+   "snippet": "Türkiye Ekonomi Kurumu (TEK) Yapay Zeka ve İktisat Eğitimi Sempozyumu 11 Aralık 2026 TOBB ETÜ - TEPAV, Ankara, Türkiye Sempozyum 2026",
+   "engine": "ddg",
+   "llm_relevance": 6,
+   "llm_extracted": true
+  },
+  "id": "7b3166d9cf11e45d"
+ },
+ {
   "title": "Şehrin Geleceğini Kodla: Yapay Zekâ Hackathonu",
   "url": "https://kommunity.com/techistanbul/events/sehrin-gelecegini-kodla-yapay-zeka-hackathonu-985868cf",
   "category": "yapay-zeka",
@@ -814,6 +736,21 @@
   "needs_review": false,
   "extra": {},
   "id": "d21c806e48e2e195"
+ },
+ {
+  "title": "Girişimciler için Şirketleşme ve Ortaklık Yapısı",
+  "url": "https://kommunity.com/techistanbul/events/girisimciler-icin-sirketlesme-ve-ortaklik-yapisi-69091e1e",
+  "category": "yapay-zeka",
+  "source": "kommunity",
+  "start_date": "2026-12-17",
+  "end_date": null,
+  "city": "Tech Istanbul | Şişli",
+  "country": "Türkiye",
+  "online": false,
+  "first_seen": "2026-12-07",
+  "needs_review": false,
+  "extra": {},
+  "id": "71891833fe29039b"
  },
  {
   "title": "Hebocon: Kusurlu Robotlar Arenası",
@@ -889,6 +826,27 @@
   "needs_review": false,
   "extra": {},
   "id": "98456837efed0c04"
+ },
+ {
+  "title": "AI & Compliance Conference - Strengthen Your AI Governance",
+  "url": "https://www.bing.com/aclick?ld=e85sl5dme4HT1R3CFNnEbr6jVUCUysDe1ugGUFEGLgDFuS4nQLDvltLoKc2Bjpq91WTzCKUY9bk2KvMmCSYPNkfDvTc2OsgpR4ptGI0Ugv5e9tPQK9jhQbCb5ptxd1Q0uoCRNFwtLIDVkH-z6tLi1THb2TgONQ1R5W1o8yp7u9M-3luG-PRoucaEAlEPZFe1Vri26lVpjnzV4UxuLQXZdS1374sqM&u=aHR0cHMlM2ElMmYlMmZ3d3cuY29ycG9yYXRlY29tcGxpYW5jZS5vcmclMmZjb25mZXJlbmNlcyUyZnNwZWNpYWxpemVkLWtub3dsZWRnZSUyZjIwMjctamFudWFyeS1haS1jb21wbGlhbmNlLWNvbmZlcmVuY2Utc2VyaWVzJTNmdXRtX2lkJTNkNDkwNzY0NTQ5JTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkNTg3NTA3OTEtMjAyNy1zY2NlLWFpLWNvbXBsaWFuY2UtamFuLXNlYXJjaCUyNnV0bV90ZXJtJTNkYWklMjUyMGdvdmVybmFuY2UlMjUyMGNvbmZlcmVuY2UlMjZoc2FfYWNjJTNkNTQ1NzIwMzE5MiUyNmhzYV9jYW0lM2Q0OTA3NjQ1NDklMjZoc2FfZ3JwJTNkMTIyNDg1NzY3OTE5MjU3NiUyNmhzYV9hZCUzZCUyNmhzYV9zcmMlM2RvJTI2aHNhX3RndCUzZGt3ZC03NjU1NDYwMDI1OTExNiUzYWxvYy0xOTAlMjZoc2Ffa3clM2RhaSUyNTIwZ292ZXJuYW5jZSUyNTIwY29uZmVyZW5jZSUyNmhzYV9tdCUzZGUlMjZoc2FfbmV0JTNkYWR3b3JkcyUyNmhzYV92ZXIlM2QzJTI2bXNjbGtpZCUzZDMyZjhiY2VmYjk4MTFkYWY5MWQ4ZDdmOTRiODIwYzhhJTI2dXRtX2NvbnRlbnQlM2RBJTI1MjAtJTI1MjBOQg&rlid=32f8bcefb9811daf91d8d7f94b820c8a",
+  "category": "ai-governance",
+  "source": "ddg-kesif",
+  "start_date": "2027-01-21",
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-07",
+  "needs_review": false,
+  "extra": {
+   "query": "site:iapp.org web conference AI governance",
+   "snippet": "Earn live CEUs at the Jan. 21 virtual AI & Compliance Conference. Save your seat. Keep up with the opportunities and risks of AI for compliance teams. Join us Jan. 21.",
+   "engine": "ddg",
+   "llm_relevance": 7,
+   "llm_extracted": true
+  },
+  "id": "5b913e582a77a3c8"
  },
  {
   "title": "AI Governance Sessions - Register for LIVE 2027",
@@ -975,6 +933,21 @@
   "id": "d30ac6ab08562a5c"
  },
  {
+  "title": "TRAI Meet-Up (aylık yapay zeka buluşması)",
+  "url": "https://turkiye.ai/trai-meet-up/",
+  "category": "yapay-zeka",
+  "source": "cekirdek-liste",
+  "start_date": "2027-03-17",
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-07",
+  "needs_review": false,
+  "extra": {},
+  "id": "d37e2a302d0c8a8d"
+ },
+ {
   "title": "5th IFC workshop on \"Data science in central banking\" | Bank ...",
   "url": "https://www.bis.org/events/20270323-5th-ifc-workshop-data-science-central-banking",
   "category": "merkez-bankaciligi",
@@ -994,6 +967,42 @@
    "llm_extracted": true
   },
   "id": "ca367a17725f0959"
+ },
+ {
+  "title": "Banca d'Italia - 5° Workshop IFC su \"Data Science in Central ...",
+  "url": "https://www.bancaditalia.it/media/agenda/2027-03-23_5-workshop-ifc-su-data-science-in-central-banking-call-for-papers/",
+  "category": "merkez-bankaciligi",
+  "source": "ddg-kesif",
+  "start_date": "2027-03-23",
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-12-07",
+  "needs_review": false,
+  "extra": {
+   "query": "central bank statistics data governance workshop",
+   "snippet": "L'Irving Fisher Committee on Central Bank Statistics (IFC) della Banca dei regolamenti internazionali (BRI), insieme alla Banca centrale della Repubblica di Türkiye (CBRT) e con il supporto della Banc",
+   "engine": "ddg",
+   "llm_relevance": 8,
+   "llm_extracted": true
+  },
+  "id": "a8884f226dd66655"
+ },
+ {
+  "title": "Tech Leaders Summit 2027",
+  "url": "https://kommunity.com/devnot/events/tech-leaders-summit-2027-9f4bdafc",
+  "category": "yapay-zeka",
+  "source": "kommunity",
+  "start_date": "2027-04-07",
+  "end_date": null,
+  "city": "Fairmont Quasar Istanbul",
+  "country": "Türkiye",
+  "online": false,
+  "first_seen": "2026-12-07",
+  "needs_review": false,
+  "extra": {},
+  "id": "67661819a63edb9d"
  },
  {
   "title": "betterCode() ABAP",
@@ -1467,6 +1476,26 @@
    "llm_relevance": 6
   },
   "id": "e82cbc9392ef66a8"
+ },
+ {
+  "title": "19. Uluslararası Bilgi Güvenliği ve Kriptoloji Konferansı",
+  "url": "https://www.ekosistemturk.com/19-uluslararasi-bilgi-guvenligi-ve-kriptoloji-konferansi-ankara-etkinligi",
+  "category": "siber-guvenlik",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": false,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "query": "siber güvenlik konferansı 2026 Türkiye",
+   "snippet": "• Konsept & Konu: 19. Uluslararası Bilgi Güvenliği ve Kriptoloji Konferansı isimli etkinlik, Konferans kategorisinde düzenlenmektedir. • Zaman & Erişim: 21 - 22 Ekim 2026 başlayacaktır. Etkinlik yeri:",
+   "engine": "ddg",
+   "llm_relevance": 9
+  },
+  "id": "578bb0c51be14a0c"
  },
  {
   "title": "19. Uluslararası Bilgi Güvenliği ve Kriptoloji Konferansı ...",
@@ -2730,6 +2759,26 @@
    "llm_relevance": 8
   },
   "id": "7b081d15947714ac"
+ },
+ {
+  "title": "AI in Banking Virtual Summit | OnCourse Learning",
+  "url": "/go/v1/AS2pt8BxR9yzaxbxyAGtVLeIZDtR4MqJxCwTZXoJiGMxGLZMDS6IoN2E2X5_gQ63tjxUNm3Sbm57bjNKa-zQxTds7x2Cf_jsGMjYR1n3RpK82r4muwX9Le6FHTjbhmPt6T1GCHHrlGzO7e-KpweTIm3_4gUF5tSHXJNyEwRKGbl34Zenu0pkUyMkWRtSSLWuYVW0xVy0JZw94nUUGX8U16kXJwu9jyvIAXKh2wc",
+  "category": "merkez-bankaciligi",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "query": "central bank AI webinar 2026 register",
+   "snippet": "Gain practical and real-world examples of how banks and credit unions are using AI today. · Learn how to be responsible and risk-aware when using AI.",
+   "engine": "ddg",
+   "llm_relevance": 6
+  },
+  "id": "1bb4d4b59a06c40f"
  },
  {
   "title": "AI in Central Banking",
@@ -4338,6 +4387,26 @@
   "id": "66fc9f0164ce643f"
  },
  {
+  "title": "Data Center İstanbul 2026 | Veri Merkezi Konferansı – DC ...",
+  "url": "https://dcnetworkturkiye.com/products/data-center-istanbul",
+  "category": "veri-merkezi",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": false,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "query": "veri merkezi etkinlik 2026 Türkiye",
+   "snippet": "Finans, sağlık, üretim ve telekom gibi kritik sektörlerden veri merkezi yöneticileri, IT uzmanları ve teknoloji sağlayıcıları Data Center İstanbul’da bir araya geliyor. Türkiye’nin özel sektör odaklı ",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "e60b51451804107c"
+ },
+ {
   "title": "Data Centre Events Calendar 2026",
   "url": "https://dataxconnect.com/insights-data-centre-events-calendar-2026/",
   "category": "veri-merkezi",
@@ -4390,6 +4459,23 @@
    "snippet": "Join 6,000+ leaders at Datacloud Global Congress 2026 in Cannes. The premier event for data centers, cloud, AI, and digital infrastructure investment."
   },
   "id": "12f726c7e5c2c726"
+ },
+ {
+  "title": "Define AI Agent Accountability Before Go-Live",
+  "url": "https://www.brighttalk.com/webcast/288/680940",
+  "category": "siber-guvenlik",
+  "source": "brighttalk-infosec",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 7
+  },
+  "id": "956286001f2f21bb"
  },
  {
   "title": "Did Your Adversary Write Your Open Source Code?",
@@ -4588,6 +4674,26 @@
   "id": "75bbdfcc1c7b9946"
  },
  {
+  "title": "ETSI - ETSI/IQC Quantum Safe Cryptography Conference 2026",
+  "url": "https://www.etsi.org/events/2592-etsi-iqc-qsc-conference-2026?highlight=WyJvdXIiLCInb3VyIiwicmVjZW50Iiwib3VyIHJlY2VudCJd",
+  "category": "kuantum",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "query": "ETSI IQC quantum safe cryptography workshop 2026",
+   "snippet": "ETSI and the Institute for Quantum Computing organize the 2026 edition of their joint event, the ETSI/IQC Quantum Safe Cryptography Conference. The next conference is travelling to Ottawa (CA) and wil",
+   "engine": "ddg",
+   "llm_relevance": 9
+  },
+  "id": "f107df43c5e896e5"
+ },
+ {
   "title": "ETSI/IQC Quantum Safe Cryptography Conference 2026",
   "url": "https://www.uscybersecurity.net/event/etsi-iqc-quantum-safe-cryptography-conference-2026/",
   "category": "kuantum",
@@ -4641,6 +4747,26 @@
    "snippet": "The edge data center market is expected to surpass $300 billion in value by 2026, but what’s driving this rapid growth? Emma Woollacott's avatar."
   },
   "id": "77f05407f4a8a83d"
+ },
+ {
+  "title": "EmTech AI 2027 in Cambridge, MA",
+  "url": "https://event.technologyreview.com/emtech-ai-2026",
+  "category": "yapay-zeka",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": false,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "query": "site:technologyreview.com EmTech 2026",
+   "snippet": "Held on MIT’s iconic campus, the innovation playground where ideas become reality, EmTech AI delivers trusted, researched guidance from MIT Technology Review’s editorial team.",
+   "engine": "ddg",
+   "llm_relevance": 6
+  },
+  "id": "4a6518847daf9108"
  },
  {
   "title": "EmTech Future 2026 in Cambridge, MA",
@@ -4770,6 +4896,26 @@
   "id": "60327dad21a67665"
  },
  {
+  "title": "Etkinlik - FinTech İstanbul",
+  "url": "https://fintechistanbul.org/category/etkinlik/",
+  "category": "merkez-bankaciligi",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "query": "FinTech İstanbul etkinlik duyuru",
+   "snippet": "İstanbul’da gerçekleşen Central Bank Payments Conference kapsamında, Inted Ltd Genel Müdürü ve FinTech İstanbul Akademi eğitmeni Haluk İnanmış ile keyifli bir söyleşi gerçekleştirdik.",
+   "engine": "ddg",
+   "llm_relevance": 6
+  },
+  "id": "3322aa4c3faf4fb1"
+ },
+ {
   "title": "Etkinlikler | Bilişim Zirvesi",
   "url": "https://www.bilisimzirvesi.com.tr/guncel-etkinlikler",
   "category": "genel-bt",
@@ -4786,6 +4932,26 @@
    "snippet": "Kayıt için tıklayınız. DEVAMINI OKU · Bilişim Zirvesi Ailesinin bir parçası olacaksınız."
   },
   "id": "40b6d5b6c7db4b7d"
+ },
+ {
+  "title": "Etkinlikler: AI bootcamp’leri, İstanbul ve online — Komünite",
+  "url": "https://komunite.com.tr/etkinlikler",
+  "category": "yapay-zeka",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "query": "kommunity.com yapay zeka etkinlik Ankara İstanbul",
+   "snippet": "Make it with Spacefast: Istanbul Kod bilmeden, kullandığın yapay zekâ aracıyla bir proje yapar ve aynı gün Spacefast’te yayına alırsın.",
+   "engine": "ddg",
+   "llm_relevance": 6
+  },
+  "id": "d99bce34f34d4936"
  },
  {
   "title": "Etkinliklerimiz | Türkiye Yapay Zeka İnisiyatifi",
@@ -4990,6 +5156,26 @@
    "llm_relevance": 6
   },
   "id": "07748404d17c929a"
+ },
+ {
+  "title": "Events: Webinars, conferences & round-tables",
+  "url": "/go/v1/ATg4B46xUTjlaxbxyAGbBnC_u1ua9VGWALy_16I1gFjfmxqQIijxpuekT63Pz5e6u3i6xSP5lhTuUeOfA4h2wLfgDBXZ2hLsy4RWVObrXzBO-X7ahYxu1bXV-533HRzKCbWagz4WiglTg9gNj78tD02Dc9lxo_6OFTa5AAbg3-zIZgQqsCCMie3iG-ZkbHT9EvjMjkWYV6WGiwg",
+  "category": "merkez-bankaciligi",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "query": "site:finextra.com webinar",
+   "snippet": "Webinar · A roadmap towards engineering resilience into the technology estate from the outset.",
+   "engine": "ddg",
+   "llm_relevance": 8
+  },
+  "id": "a8c9e723017d246d"
  },
  {
   "title": "Eğitim Teknolojileri Zirvesi 2026'da Yapay Zeka ve Kuantum Tartışıldı",
@@ -7367,6 +7553,23 @@
   "id": "8c23124b11ccce1c"
  },
  {
+  "title": "No Blind Spots: Securing your AI Deployments Against Security Attacks",
+  "url": "https://www.brighttalk.com/webcast/288/680937",
+  "category": "siber-guvenlik",
+  "source": "brighttalk-infosec",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 8
+  },
+  "id": "79be07cd7fa16511"
+ },
+ {
   "title": "On Demand Webinar: Accelerating Machine Learning",
   "url": "https://www.finextra.com/event-info/212/on-demand-webinar-accelerating-machine-learning--how-to-make-it-beneficial-to-your-bank",
   "category": "merkez-bankaciligi",
@@ -7385,6 +7588,46 @@
    "llm_relevance": 6
   },
   "id": "cc445fed443bf797"
+ },
+ {
+  "title": "On-Demand Webinar - Real-Time Payments: How Banks and FIs can win competitive advantage",
+  "url": "/go/v1/ATg4B46xUTjlaxbxyAGbBnC_u1ua9VGWALy_16I1geXFNeQKUliHnJcaqDBO09oUm9UEQfbTimqTNyE8WPY9EzdGJip4qlHYM0K7c4zyZ5IyHaoWvRyYDtzwnQAgIR3CscejKzUp8soCMaApnYzgHgVND4kD2gxjZhY0mOsexUFchLwnLIVpLJ_8USewe0gBFnq_lVwaosjervvf8AASI2BYl_CFnHQ5FkYMNAhkycuylIqaREI4JFSTM2jaDvm1_IYtqQ4TjmYJTSHdlr84fMxsEa0Q2j5xPZBkIvP3o6rS7UVmmIwC",
+  "category": "merkez-bankaciligi",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "query": "site:finextra.com webinar",
+   "snippet": "Sign up for this Finextra webinar, hosted in association with Bottomline Technologies, to join our panel of industry experts who will examine how…",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "2154267a26c93b2a"
+ },
+ {
+  "title": "On-Demand Webinar - Should banks rethink how they invest in payment hubs?",
+  "url": "/go/v1/ATg4B46xUTjlaxbxyAGbBnC_u1ua9VGWALy_16I1g6LEySMOGq-iiPGFfH9v7MAibAbQXidD5YHeudgf44V9-dv2gU_91BUDHEZ7izoHBGc4kbOXFVnSo6ZBWA7aK7qzLv-glWEq73oAH8K73S9hC-qOhSGAWuUq6A8mZTF-YW0f9tpkp8KYCin3NyNOZW8-Zn1Q4k5q2RFlz2rqx2PsnEG-9lxERqcNaBhdRb3lNJTrisjxELNpv8yeX_7I_Dh4yJprZ_Hh6PgkIdlfBDKrCftZuCCXMnXgAw",
+  "category": "merkez-bankaciligi",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "query": "site:finextra.com webinar",
+   "snippet": "Watch the on-demand webinar with ACI Worldwide, as our panel of industry experts discuss why payment hubs need to change, if this is the right time…",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "889e583cf0a15048"
  },
  {
   "title": "On-Demand – AI in payments: Short-term gains, long-term ...",
@@ -7777,6 +8020,23 @@
    "snippet": "Event Post Quantum Cryptography Webinar with IBM June 18th Announcement 2026 CRN Solution Provider 500 Announcement Check out The BLUF Podcast today!"
   },
   "id": "701adc5189178840"
+ },
+ {
+  "title": "Post-Quantum Migration in Practice: Assessing Readiness and Planning Strategically",
+  "url": "https://www.brighttalk.com/webcast/288/678784",
+  "category": "siber-guvenlik",
+  "source": "brighttalk-infosec",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 8
+  },
+  "id": "402e0d9199a23cd8"
  },
  {
   "title": "Post-quantum cryptography",
@@ -10145,6 +10405,26 @@
   "id": "24ce9f5912dfb989"
  },
  {
+  "title": "Webinar | The Data Center Construction Boom 2026",
+  "url": "https://commercial.allianz.com/content/dam/onemarketing/commercial/commercial/reports/commercial-data-center-construction-boom-2026-webinar.pdf",
+  "category": "veri-merkezi",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "query": "data center infrastructure webinar 2026",
+   "snippet": "High-rise data centers face significant physical risks, with structural defects in cooling and power systems often leading to major, costly delays and disputes.",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "3afd9463c5a59984"
+ },
+ {
   "title": "Webinar – Data centre trends for 2026: Power, cooling, M&A ...",
   "url": "https://stlpartners.com/webinar/data-centre-trends/",
   "category": "veri-merkezi",
@@ -10424,6 +10704,26 @@
   "id": "c9fe69be82216abe"
  },
  {
+  "title": "What is Central Banking training? - Windsor Training Virtual Series",
+  "url": "/go/v1/AXrXubJDal19axbxyAHPsygoQTKPnBiK7LLvCe-2h4G8hepJkZwXwoTBuAEn14Bke_rgee2X9LLhUa-Dh_ZI-gm2PsvXlYCT7JKh-hzNAXiq5j7JaXGAlBObVEafUFJPNpqp84pms0A2MG3jme2SK5sMW223V9rmt3aPOoay3xejQEOL3fBrNsAzPE8HXdknAlM9XEoiJSo_OtqVLkSabeAVXC3004FDkizvaBFxYpCfYZEkxVctFhMTCQ",
+  "category": "merkez-bankaciligi",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "query": "site:centralbanking.com events OR training",
+   "snippet": "Our training is now online following many years of successful physical events in Cambridge, Windsor and Kuala Lumpur.",
+   "engine": "ddg",
+   "llm_relevance": 6
+  },
+  "id": "e2cbfcd907ea2028"
+ },
+ {
   "title": "What markets won’t fix: do payments need public intervention?",
   "url": "https://www.omfif.org/meetings/what-markets-wont-fix-do-payments-need-public-intervention/",
   "category": "merkez-bankaciligi",
@@ -10496,6 +10796,23 @@
   "id": "351b0354c3941d98"
  },
  {
+  "title": "When Cyber Gets Physical: An Introduction to OT Cybersecurity",
+  "url": "https://www.brighttalk.com/webcast/288/677503",
+  "category": "siber-guvenlik",
+  "source": "brighttalk-infosec",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 6
+  },
+  "id": "fcf4f0082d581f68"
+ },
+ {
   "title": "Where crypto meets payments: CBDCs, stablecoins, and digital rails in context",
   "url": "https://www.brighttalk.com/webinar/where-crypto-meets-payments-cbdcs-stablecoins-and-digital-rails-in-context/",
   "category": "merkez-bankaciligi",
@@ -10546,6 +10863,26 @@
    "snippet": "Feb 11, 2026 · As the financial sector embraces rapid digital transformation, the risks and complexities of cybersecurity have never been greater. The Winter Cyber Solutions Fest 2026: Finance and Ban"
   },
   "id": "9df55fa5cae9fdc5"
+ },
+ {
+  "title": "Winter Cyber Solutions Fest 2026: Finance and Banking | SANS Institute",
+  "url": "/go/v1/AcjFwcsQCgnvaxbxyAGcwsgtYX31ZWK7fYXAnSp2hZ74WgP2fkVZpp7nsdljKRtmP_DM8Uk0QU12pG3tpnkTfPwog3WD6yi__rzLGo0Ry_Z7Inbs-b7tFlDvgltVvg8qYnn-qTxZhTuFCZ3x_bPP6nUb71kAMMl2LSo4k189EM499LlpRl4hl0DcbHSDiUi6VcV44aTKl1VWJP4PMBE_Un-Ex3UL7dnaLRPm2lypXJmnUN32PvXZ0_Kr3b8dXm_iCQ",
+  "category": "siber-guvenlik",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-07",
+  "needs_review": true,
+  "extra": {
+   "query": "cybersecurity financial sector webinar 2026",
+   "snippet": "This session explores how leading financial organizations are shifting to continuous exposure management to detect risk in real time, prioritize threats by business impact, and automate…",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "0f4554fccc8d1b52"
  },
  {
   "title": "Workshop The Economics of CBDCs and Non-Bank Private Monies",
