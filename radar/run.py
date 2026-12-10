@@ -91,7 +91,9 @@ def main() -> int:
             existing.pop(e["id"], None)
     all_new = confirmed + passed
 
-    store.prune(existing)
+    budanan = store.prune(existing)
+    if any(budanan.values()):
+        print(f"[budama] {budanan['gecmis']} bitmiş etkinlik, {budanan['tarihsiz']} eski ipucu silindi")
     store.save(existing)
 
     b = write_bulletin(all_new, existing)

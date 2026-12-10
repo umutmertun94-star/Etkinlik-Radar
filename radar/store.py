@@ -51,14 +51,26 @@ def merge(existing: dict[str, dict], fetched: list[Event]) -> list[dict]:
     return new
 
 
-def prune(existing: dict[str, dict], keep_past_days: int = 30) -> None:
-    """Bitiş tarihi keep_past_days günden eski olan kayıtları depodan siler.
+def prune(existing: dict[str, dict], keep_past_days: int = 7,
+          keep_undated_days: int = 60) -> dict[str, int]:
+    """Depoyu budar; silinen sayılarını döndürür.
 
-    Tarihi olmayan kayıtlara dokunmaz (ipuçları tarih netleşene kadar durur).
+    - Bitiş tarihi keep_past_days günden eski kayıtlar silinir (bitmiş
+      etkinliğin işe yararlığı yok; 7 gün yalnızca "geçen hafta" bağlamı için).
+    - Tarihi olmayan kayıtlar (ipuçları) ilk görülmelerinden keep_undated_days
+      gün sonra silinir. Tarih bu sürede netleşmediyse ipucu ölmüştür; aynı
+      bağlantı yeniden bulunursa yeni ipucu olarak bültene girer.
     """
-    cutoff = (dt.date.today() - dt.timedelta(days=keep_past_days)).isoformat()
+    today = dt.date.today()
+    cutoff = (today - dt.timedelta(days=keep_past_days)).isoformat()
+    cutoff_undated = (today - dt.timedelta(days=keep_undated_days)).isoformat()
+    silinen = {"gecmis": 0, "tarihsiz": 0}
     for eid in list(existing):
         e = existing[eid]
         end = e.get("end_date") or e.get("start_date")
-        if end and end < cutoff:
-            del existing[eid]
+        if end:
+            if end < cutoff:
+                del existing[eid]; silinen["gecmis"] += 1
+        elif (e.get("first_seen") or today.isoformat()) < cutoff_undated:
+            del existing[eid]; silinen["tarihsiz"] += 1
+    return silinen

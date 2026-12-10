@@ -66,7 +66,7 @@ footer a{color:var(--online)}
 <body>
 <header><div class="wrap">
   <h1>Etkinlik Radarı</h1>
-  <div class="stamp">son tarama: __UPDATED__ · kaynak: otomatik haftalık tarama</div>
+  <div class="stamp">son tarama: __UPDATED__ · her pazartesi 07:00 otomatik tarama</div>
 </div></header>
 <div class="wrap">
   <nav class="filters" id="filters" aria-label="Filtreler"></nav>
@@ -143,7 +143,11 @@ render();
 
 def write_dashboard(all_events: dict[str, dict]) -> Path:
     DOCS.mkdir(parents=True, exist_ok=True)
-    shown = [e for e in all_events.values() if e.get("start_date") and not e.get("needs_review")]
+    # yalnızca yaklaşan etkinlikler: başlangıcı ya da bitişi bugünden önce olmayanlar
+    today = dt.date.today().isoformat()
+    shown = [e for e in all_events.values()
+             if e.get("start_date") and not e.get("needs_review")
+             and (e.get("end_date") or e["start_date"]) >= today]
     html = TEMPLATE.replace(
         "__EVENTS_JSON__", json.dumps(shown, ensure_ascii=False)
     ).replace(

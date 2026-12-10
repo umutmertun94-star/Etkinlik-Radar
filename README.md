@@ -23,7 +23,7 @@ Her tarama yalnızca **ilk kez görülen** etkinlikleri bültene yazar; dashboar
 
 1. **Repo**: GitHub'da yeni repo aç (private olabilir), bu dosyaları push'la.
 2. **Actions**: repo → Settings → Actions → "Allow all actions" açık olsun.
-   Workflow her pazartesi 09:00 TSİ'de kendiliğinden çalışır; Actions
+   Workflow her pazartesi 07:00 TSİ'de kendiliğinden çalışır; Actions
    sekmesinden "Run workflow" ile elle de tetiklenir.
 3. **Pages (dashboard)**: Settings → Pages → Source: "Deploy from a branch"
    → Branch: `main`, klasör: `/docs`. Dashboard adresi:
@@ -127,3 +127,11 @@ yerinde bırakıldı.
 - İpuçlarından otomatik tarih/yer çıkarımı (LLM ile)
 - E-posta bildirimi (Actions üzerinden ücretsiz eklenebilir)
 - Bülteni mevcut bülten üretici araca besleme (docs/events.json hazır)
+
+## Saklama
+
+- Bitmiş etkinlikler bitiş tarihinden 7 gün sonra depodan silinir; sitedeki
+  takvim ve `docs/events.json` yalnızca yaklaşan etkinlikleri içerir.
+- Tarihi netleşmeyen ipuçları (`needs_review`) ilk görülmelerinden 60 gün sonra
+  silinir. Aynı bağlantı yeniden bulunursa yeni ipucu olarak bültene girer.
+- Haftalık bültenler (`output/`) silinmez.

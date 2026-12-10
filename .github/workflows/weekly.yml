@@ -2,7 +2,7 @@ name: Haftalık etkinlik taraması
 
 on:
   schedule:
-    - cron: "0 6 * * 1"   # her pazartesi 06:00 UTC (09:00 TSİ)
+    - cron: "0 4 * * 1"   # her pazartesi 07:00 TSİ = 04:00 UTC (Türkiye UTC+3, yaz saati yok)
   workflow_dispatch:        # elle tetikleme (Actions sekmesinden "Run workflow")
 
 permissions:
