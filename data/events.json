@@ -1,86 +1,5 @@
 [
  {
-  "title": "13. SDMX Experts Workshop (TÜİK + OECD + TCMB ev sahipliğinde)",
-  "url": "https://www.sdmxexperts2026.org/",
-  "category": "merkez-bankaciligi",
-  "source": "cekirdek-liste",
-  "start_date": "2026-11-30",
-  "end_date": "2026-12-04",
-  "city": "Ankara",
-  "country": "Türkiye",
-  "online": false,
-  "first_seen": "2026-08-18",
-  "needs_review": false,
-  "extra": {},
-  "id": "064d59af190bef1d"
- },
- {
-  "title": "DevOpsCon Munich",
-  "url": "https://devopscon.io/muenchen",
-  "category": "genel-bt",
-  "source": "confstech",
-  "start_date": "2026-11-30",
-  "end_date": "2026-12-04",
-  "city": "Munich",
-  "country": "Germany",
-  "online": true,
-  "first_seen": "2026-08-12",
-  "needs_review": false,
-  "extra": {},
-  "id": "8beea3660df4e5cb"
- },
- {
-  "title": "IT Security Summit Munich",
-  "url": "https://it-security-summit.com/munich",
-  "category": "siber-guvenlik",
-  "source": "confstech",
-  "start_date": "2026-11-30",
-  "end_date": "2026-12-04",
-  "city": "Munich",
-  "country": "Germany",
-  "online": true,
-  "first_seen": "2026-08-12",
-  "needs_review": false,
-  "extra": {},
-  "id": "2943c131a33c4b33"
- },
- {
-  "title": "AI Çağında Yeni Nesil Kullanıcı Deneyimi",
-  "url": "https://kommunity.com/techistanbul/events/ai-caginda-yeni-nesil-kullanici-deneyimi-78a99296",
-  "category": "yapay-zeka",
-  "source": "kommunity",
-  "start_date": "2026-12-03",
-  "end_date": null,
-  "city": "Tech Istanbul | Şişhane",
-  "country": "Türkiye",
-  "online": false,
-  "first_seen": "2026-11-30",
-  "needs_review": false,
-  "extra": {},
-  "id": "da364200f99c8bda"
- },
- {
-  "title": "When Data Meet AI — 05.12.2026 / İstanbul",
-  "url": "https://whendatameet.ai/",
-  "category": "yapay-zeka",
-  "source": "ddg-kesif",
-  "start_date": "2026-12-05",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-12-07",
-  "needs_review": false,
-  "extra": {
-   "query": "kommunity.com yapay zeka etkinlik Ankara İstanbul",
-   "snippet": "2 days ago · Veri ve yapay zekâ buluşması. Haliç Üniversitesi 5. Levent, Küçük Konferans Salonu. Kapı açılışı 12:00, ilk oturum 13:00. Katılım ücretsiz.",
-   "engine": "ddg",
-   "llm_relevance": 9,
-   "llm_extracted": true
-  },
-  "id": "2445d206bd4fddda"
- },
- {
   "title": "GITEX Global 2026 (+ GITEX Scale Summit, Ai Everything)",
   "url": "https://www.gitex.com/",
   "category": "yapay-zeka",
@@ -109,6 +28,27 @@
   "needs_review": false,
   "extra": {},
   "id": "cefbe19080902f64"
+ },
+ {
+  "title": "CBDCs, Payment Firms, and Geopolitics-Luohan Academy",
+  "url": "/go/v1/AadQ8nMmk_GJayBSBAFWL7tQgh7I02FlkR4xV5VQgA8LNh4Z350QyLrMxdTDWVwWWfenjRr8aQzWXNmvqdFq9T193qyKheCelCj3gs9WSbuBZz0by4Dmtz35_ZcrGjDuIjkhiu5sbISCvQevAeGzeg7V55BI4Bpv6BcXqsQH_vnmyFbRcuzeGk4lMXSR-jm7GakdFhqaLBUWl3DN1ZVujAI",
+  "category": "merkez-bankaciligi",
+  "source": "ddg-kesif",
+  "start_date": "2026-12-08",
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-12-14",
+  "needs_review": false,
+  "extra": {
+   "query": "CBDC payments webinar 2026",
+   "snippet": "CBDCs, Payment Firms, and Geopolitics December 8, 2026 Tobias Berg · He has also been a Research Fellow at the Leibniz Institute for Financial Research (SAFE) since 2023.",
+   "engine": "ddg",
+   "llm_relevance": 7,
+   "llm_extracted": true
+  },
+  "id": "1723fd7ac1b85f70"
  },
  {
   "title": "Webinar: Every rail, every millisecond: Rethinking payments risk",
@@ -145,27 +85,6 @@
   "needs_review": false,
   "extra": {},
   "id": "9dd7133a06f80981"
- },
- {
-  "title": "TEK - Conferences",
-  "url": "https://tek.org.tr/conference/smtea-2026",
-  "category": "yapay-zeka",
-  "source": "ddg-kesif",
-  "start_date": "2026-12-11",
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-12-07",
-  "needs_review": false,
-  "extra": {
-   "query": "yapay zeka konferansı 2026 İstanbul Ankara",
-   "snippet": "Türkiye Ekonomi Kurumu (TEK) Yapay Zeka ve İktisat Eğitimi Sempozyumu 11 Aralık 2026 TOBB ETÜ - TEPAV, Ankara, Türkiye Sempozyum 2026",
-   "engine": "ddg",
-   "llm_relevance": 6,
-   "llm_extracted": true
-  },
-  "id": "7b3166d9cf11e45d"
  },
  {
   "title": "Şehrin Geleceğini Kodla: Yapay Zekâ Hackathonu",
@@ -211,6 +130,21 @@
   "needs_review": false,
   "extra": {},
   "id": "d21c806e48e2e195"
+ },
+ {
+  "title": "BBT English Speaking Club",
+  "url": "https://kommunity.com/bursa-bilisim-toplulugu/events/bbt-english-speaking-club-a76e6b6e",
+  "category": "yapay-zeka",
+  "source": "kommunity",
+  "start_date": "2026-12-17",
+  "end_date": null,
+  "city": "Petresso - Odunluk",
+  "country": "Türkiye",
+  "online": false,
+  "first_seen": "2026-12-14",
+  "needs_review": false,
+  "extra": {},
+  "id": "4a6928096c37ee40"
  },
  {
   "title": "Girişimciler için Şirketleşme ve Ortaklık Yapısı",
@@ -271,6 +205,21 @@
   "needs_review": false,
   "extra": {},
   "id": "33d803aef0f6f221"
+ },
+ {
+  "title": "Girişimciler için Satışa Hazırlık: İlk Müşteriye Giden Yol",
+  "url": "https://kommunity.com/techistanbul/events/girisimciler-icin-satisa-hazirlik-ilk-musteriye-giden-yol-23be5437",
+  "category": "yapay-zeka",
+  "source": "kommunity",
+  "start_date": "2026-12-22",
+  "end_date": null,
+  "city": "Tech Istanbul | Şişli",
+  "country": "Türkiye",
+  "online": false,
+  "first_seen": "2026-12-14",
+  "needs_review": false,
+  "extra": {},
+  "id": "db3269cb89f51b2f"
  },
  {
   "title": "M365 Con",
@@ -373,6 +322,21 @@
   "needs_review": false,
   "extra": {},
   "id": "70e9177c5a045db7"
+ },
+ {
+  "title": "JavaLand",
+  "url": "https://www.javaland.eu",
+  "category": "genel-bt",
+  "source": "confstech",
+  "start_date": "2027-03-01",
+  "end_date": "2027-03-03",
+  "city": "Rust",
+  "country": "Germany",
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": false,
+  "extra": {},
+  "id": "d045ec72b78dba53"
  },
  {
   "title": "INTED",
@@ -693,24 +657,42 @@
   "id": "5a3dcd1389734095"
  },
  {
-  "title": "19. Uluslararası Bilgi Güvenliği ve Kriptoloji Konferansı",
-  "url": "https://www.ekosistemturk.com/19-uluslararasi-bilgi-guvenligi-ve-kriptoloji-konferansi-ankara-etkinligi",
+  "title": "11th eHealth Security Conference",
+  "url": "https://www.enisa.europa.eu/events/11th-ehealth-security-conference",
   "category": "siber-guvenlik",
+  "source": "enisa-events",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "date_raw": "7 Oct 2026",
+   "llm_relevance": 6
+  },
+  "id": "e82cbc9392ef66a8"
+ },
+ {
+  "title": "20. İstanbul Bilişim Kongresi - Yapay Zekâ Destekli Gelecek",
+  "url": "https://www.protokol.org.tr/etkinlik/istanbul-bilisim-kongresi-2026",
+  "category": "genel-bt",
   "source": "ddg-kesif",
   "start_date": null,
   "end_date": null,
   "city": null,
   "country": null,
   "online": false,
-  "first_seen": "2026-12-07",
+  "first_seen": "2026-12-14",
   "needs_review": true,
   "extra": {
-   "query": "siber güvenlik konferansı 2026 Türkiye",
-   "snippet": "• Konsept & Konu: 19. Uluslararası Bilgi Güvenliği ve Kriptoloji Konferansı isimli etkinlik, Konferans kategorisinde düzenlenmektedir. • Zaman & Erişim: 21 - 22 Ekim 2026 başlayacaktır. Etkinlik yeri:",
+   "query": "site:protokol.org.tr etkinlik teknoloji yapay zeka",
+   "snippet": "Etkinliğin temel amacı, yapay zeka destekli geleceğin şekillenmesinde rol oynayan teknoloji liderlerini, araştırmacıları, girişimcileri ve politika yapıcılarını bir araya getirerek bilgi paylaşımını v",
    "engine": "ddg",
-   "llm_relevance": 9
+   "llm_relevance": 7
   },
-  "id": "578bb0c51be14a0c"
+  "id": "08b05eb2f00a1e19"
  },
  {
   "title": "2026 Large load and data centres webinar series",
@@ -731,6 +713,77 @@
    "llm_relevance": 7
   },
   "id": "3bc5105666fd1c12"
+ },
+ {
+  "title": "3rd European Cybersecurity Awareness Raising Conference",
+  "url": "https://www.enisa.europa.eu/events/3rd-european-cybersecurity-awareness-raising-conference",
+  "category": "siber-guvenlik",
+  "source": "enisa-events",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "date_raw": "11 Nov 2026",
+   "llm_relevance": 7
+  },
+  "id": "aa57d2b4a2017172"
+ },
+ {
+  "title": "6th ENISA-ERA Conference on Cybersecurity in Railways",
+  "url": "https://www.enisa.europa.eu/events/6th-enisa-era-conference-on-cybersecurity-in-railways",
+  "category": "siber-guvenlik",
+  "source": "enisa-events",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "date_raw": "22 To 23 Mar 2027",
+   "llm_relevance": 7
+  },
+  "id": "e2680fca060bc125"
+ },
+ {
+  "title": "9th E.DSO – EE-ISAC – ENCS – ENISA Cybersecurity Energy Forum",
+  "url": "https://www.enisa.europa.eu/events/9th-edso-ee-isac-encs-enisa-cybersecurity-energy-forum",
+  "category": "siber-guvenlik",
+  "source": "enisa-events",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "date_raw": "8 Oct 2026",
+   "llm_relevance": 6
+  },
+  "id": "64f4df48be42ef91"
+ },
+ {
+  "title": "A Venture Capital perspective of digital transformation in Financial Services",
+  "url": "https://www.brighttalk.com/webinar/a-venture-capital-perspective-of-digital-transformation-in-financial-services/",
+  "category": "merkez-bankaciligi",
+  "source": "brighttalk-fintech",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 6
+  },
+  "id": "a7bdbd7f25902b40"
  },
  {
   "title": "AI Conference 2026 - Register for re:Invent 2026",
@@ -773,6 +826,26 @@
   "id": "658c7ee75f551988"
  },
  {
+  "title": "AI Events in Istanbul | AI Tinkerers Meetups 2026",
+  "url": "https://istanbul.aitinkerers.org/",
+  "category": "yapay-zeka",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": false,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "query": "lu.ma Istanbul AI meetup etkinlik",
+   "snippet": "If you are writing code to build agents, voice tools, search, evals, and other AI infrastructure, then this is the meetup for you. Attendees are engineers, founders, and researchers doing hands-on tec",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "11906baeae0037c5"
+ },
+ {
   "title": "AI Events in Istanbul · Luma",
   "url": "https://luma.com/discover/istanbul/ai",
   "category": "yapay-zeka",
@@ -793,6 +866,26 @@
   "id": "6314f8043742b226"
  },
  {
+  "title": "AI Founder Night: Meetup Istanbul · Luma",
+  "url": "https://luma.com/lkr1agj2",
+  "category": "yapay-zeka",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": false,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "query": "lu.ma Istanbul AI meetup etkinlik",
+   "snippet": "AI Founders Night: Meetup Istanbul. Some of the best things in the AI ecosystem happen when the right people end up in the same room. That's exactly what we're creating. On January 25, Milyonus is bri",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "12a892c4d3bfe737"
+ },
+ {
   "title": "AI Meetup | Meetup",
   "url": "https://www.meetup.com/istanbul-ai-meetup/",
   "category": "yapay-zeka",
@@ -811,6 +904,23 @@
    "llm_relevance": 7
   },
   "id": "6fca887160ebe836"
+ },
+ {
+  "title": "AI and Cybersecurity: Navigating the Expanding Threat Landscape",
+  "url": "https://www.brighttalk.com/webcast/15321/639822",
+  "category": "yapay-zeka",
+  "source": "brighttalk-ai",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 8
+  },
+  "id": "9353c20b5f4254b0"
  },
  {
   "title": "AI and Cybersecurity: Securing AI While Strengthening Defense",
@@ -871,6 +981,26 @@
   "id": "ddea8bb472e9f0f7"
  },
  {
+  "title": "About Us – ISC Türkiye",
+  "url": "/go/v1/AQ-XoaBnlMvEayBRyAGvQ4SML8vJzGKIGhP5BINahumtsIjs6eYzL2EdiKo02qw6sgkng4LVupfUKLDxU46dLnh8BekoCvjkv_gNhCskqxZ8GbwZRDMfE9CTDTeYmE8Qk5aGzTbLw4sYVCnY6BIMrpjeUNubT4YZJYfTNn7veD8eneUFa3e83XkR4zzDZ74TqLXih7XEIKSASws",
+  "category": "siber-guvenlik",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": false,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "query": "siber güvenlik konferansı 2026 Türkiye",
+   "snippet": "ISC TURKEY 2026 – 19TH INTERNATIONAL INFORMATION SECURITY AND CRYPTOLOGY CONFERENCE GENERAL INFORMATION The 19th International Conference on Information Security and Cryptology will be…",
+   "engine": "ddg",
+   "llm_relevance": 9
+  },
+  "id": "95790f5c4ea29371"
+ },
+ {
   "title": "Anasayfa | Türkiye Yapay Zeka Zirvesi 2026",
   "url": "https://zirve.turkiye.ai/",
   "category": "genel-bt",
@@ -908,6 +1038,43 @@
   "id": "ca11590763e3a709"
  },
  {
+  "title": "Back to Basics: Fintech Cybersecurity 101",
+  "url": "https://www.brighttalk.com/webinar/back-to-basics-fintech-cybersecurity-101/",
+  "category": "merkez-bankaciligi",
+  "source": "brighttalk-fintech",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 6
+  },
+  "id": "7575b5e3e6f9472a"
+ },
+ {
+  "title": "Banking with AI (Webinar) - lba.org",
+  "url": "https://lba.org/LBA/LBA/Education/Event_Display.aspx?EventKey=BWAWNOV26",
+  "category": "merkez-bankaciligi",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "query": "central bank AI webinar 2026 register",
+   "snippet": "Join us for \"Banking with AI,\" an exclusive webinar exploring how regional banks can bridge the gap between legacy infrastructure and next-generation artificial intelligence without 'breaking the bank",
+   "engine": "ddg",
+   "llm_relevance": 8
+  },
+  "id": "27ba42170bc1d77f"
+ },
+ {
   "title": "Behind the Tabletop: What a Hospital Ransomware Exercise Can Teach Us About SOC Readiness",
   "url": "https://www.brighttalk.com/webcast/288/676643",
   "category": "siber-guvenlik",
@@ -940,23 +1107,6 @@
    "llm_relevance": 8
   },
   "id": "32bd97fded6e866b"
- },
- {
-  "title": "Blocking Isn't Enough: Collaborative Defense for IT Leaders",
-  "url": "https://www.brighttalk.com/webcast/288/677236",
-  "category": "siber-guvenlik",
-  "source": "brighttalk-infosec",
-  "start_date": null,
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-10-12",
-  "needs_review": true,
-  "extra": {
-   "llm_relevance": 6
-  },
-  "id": "be9ebb83a9ec95aa"
  },
  {
   "title": "Breaking the Glass Firewall: The Unwritten Lessons of Becoming a CISO",
@@ -1034,6 +1184,23 @@
   "id": "240ab62dd58f58ab"
  },
  {
+  "title": "Contextualizing Tech and Cyber Risk",
+  "url": "https://www.brighttalk.com/webcast/288/679478",
+  "category": "siber-guvenlik",
+  "source": "brighttalk-infosec",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 7
+  },
+  "id": "87eb7e6cc1ca4ab0"
+ },
+ {
   "title": "CyberPhysical CyberSecurity",
   "url": "https://www.brighttalk.com/webcast/288/677764",
   "category": "siber-guvenlik",
@@ -1071,6 +1238,24 @@
   "id": "8355215f19e02dc0"
  },
  {
+  "title": "Cybersecurity in a shifting Threat Landscape - Webinar",
+  "url": "https://www.enisa.europa.eu/events/cybersecurity-in-a-shifting-threat-landscape-webinar",
+  "category": "siber-guvenlik",
+  "source": "enisa-events",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "date_raw": "29 Sep 2026",
+   "llm_relevance": 6
+  },
+  "id": "fad60474f15e5278"
+ },
+ {
   "title": "Data Center Energy Conference - AI Infrastructure Conference",
   "url": "https://www.bing.com/aclick?ld=e8LrF94D3QZ0DhGVgOra6S9zVUCUz_Yr5PTBEc2RUFexrJuzYG36jy0LjnZR2KxLqfWvdGj-Oyy5AEuwR_ibofdsc1vqaZ8Q6TTNbQoSfZDhg4xQkGPO8Jy3fspDRydBPO3SKph6GEv9ycxcX9Qu9WeApkbwNV9IkoQKWWxpZnN6tlaV7V3jpd7iE8oGqnrst-8YD-ThIWE1A-UyhtTSDjKLg0ndo&u=aHR0cHMlM2ElMmYlMmZhaXdvcmxkLmNvbSUyZiUzZm1hdGNodHlwZSUzZHAlMjZhZGdyb3VwaWQlM2QxMzU4OTk5MTEwMDE2MTA2JTI2a2V5d29yZCUzZGRhdGElMjUyMGNlbnRlciUyNTIwY29uZmVyZW5jZXMlMjZjcmVhdGl2ZSUzZCUyNmFkcG9zaXRpb24lM2QlMjZjYW1wYWlnbmlkJTNkNTMzNjk1NzAzJTI2bmV0d29yayUzZG8lMjZwbGFjZW1lbnQlM2QlMjZ0YXJnZXRpZCUzZGt3ZC04NDkzODcyMDQ2NTI2MCUyNm1zY2xraWQlM2RjZWU1MmMwNTc5M2YxZWQyNGE3NzQ2ZmU3NmMyZDAzMyUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZEFJSVQlMjUyMC0lMjUyMFNlYXJjaCUyNnV0bV90ZXJtJTNkZGF0YSUyNTIwY2VudGVyJTI1MjBjb25mZXJlbmNlcyUyNnV0bV9jb250ZW50JTNkQWQlMjUyMGdyb3VwJTI1MjAx&rlid=cee52c05793f1ed24a7746fe76c2d033",
   "category": "veri-merkezi",
@@ -1091,26 +1276,6 @@
   "id": "ad53002c0a9d31e8"
  },
  {
-  "title": "Data Center İstanbul 2026 | Veri Merkezi Konferansı – DC ...",
-  "url": "https://dcnetworkturkiye.com/products/data-center-istanbul",
-  "category": "veri-merkezi",
-  "source": "ddg-kesif",
-  "start_date": null,
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-12-07",
-  "needs_review": true,
-  "extra": {
-   "query": "veri merkezi etkinlik 2026 Türkiye",
-   "snippet": "Finans, sağlık, üretim ve telekom gibi kritik sektörlerden veri merkezi yöneticileri, IT uzmanları ve teknoloji sağlayıcıları Data Center İstanbul’da bir araya geliyor. Türkiye’nin özel sektör odaklı ",
-   "engine": "ddg",
-   "llm_relevance": 7
-  },
-  "id": "e60b51451804107c"
- },
- {
   "title": "Define AI Agent Accountability Before Go-Live",
   "url": "https://www.brighttalk.com/webcast/288/680940",
   "category": "siber-guvenlik",
@@ -1126,6 +1291,23 @@
    "llm_relevance": 7
   },
   "id": "956286001f2f21bb"
+ },
+ {
+  "title": "Digital ID, Open Banking, BNPL, Tokenization, PSD2 SCA, Crypto Assets, Payments",
+  "url": "https://www.brighttalk.com/webinar/digital-id-open-banking-bnpl-tokenization-psd2-sca-crypto-assets-payments/",
+  "category": "merkez-bankaciligi",
+  "source": "brighttalk-fintech",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 7
+  },
+  "id": "d16a04b7f49df338"
  },
  {
   "title": "Digital money summit 2027",
@@ -1146,24 +1328,6 @@
   "id": "9f4aba7795bbb106"
  },
  {
-  "title": "ENISA PQC Webinars - How is Estonia approaching the Post-Quantum Cryptography transition?",
-  "url": "https://www.enisa.europa.eu/events/enisa-pqc-webinars-how-is-estonia-approaching-the-post-quantum-cryptography-transition",
-  "category": "siber-guvenlik",
-  "source": "enisa-events",
-  "start_date": null,
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-10-12",
-  "needs_review": true,
-  "extra": {
-   "date_raw": "22 Oct 2026",
-   "llm_relevance": 9
-  },
-  "id": "9c345ee0e82c4832"
- },
- {
   "title": "ETSI - ETSI/IQC Quantum Safe Cryptography Conference 2026",
   "url": "https://www.etsi.org/events/2592-etsi-iqc-qsc-conference-2026?highlight=WyJvdXIiLCInb3VyIiwicmVjZW50Iiwib3VyIHJlY2VudCJd",
   "category": "kuantum",
@@ -1182,26 +1346,6 @@
    "llm_relevance": 9
   },
   "id": "f107df43c5e896e5"
- },
- {
-  "title": "EmTech AI 2027 in Cambridge, MA",
-  "url": "https://event.technologyreview.com/emtech-ai-2026",
-  "category": "yapay-zeka",
-  "source": "ddg-kesif",
-  "start_date": null,
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": false,
-  "first_seen": "2026-12-07",
-  "needs_review": true,
-  "extra": {
-   "query": "site:technologyreview.com EmTech 2026",
-   "snippet": "Held on MIT’s iconic campus, the innovation playground where ideas become reality, EmTech AI delivers trusted, researched guidance from MIT Technology Review’s editorial team.",
-   "engine": "ddg",
-   "llm_relevance": 6
-  },
-  "id": "4a6518847daf9108"
  },
  {
   "title": "EmTech Future 2026 in Cambridge, MA",
@@ -1322,6 +1466,23 @@
   "id": "a8c9e723017d246d"
  },
  {
+  "title": "Frictionless and Secure KYC with Data-Centric Zero Trust",
+  "url": "https://www.brighttalk.com/webinar/frictionless-and-secure-kyc-with-data-centric-zero-trust/",
+  "category": "merkez-bankaciligi",
+  "source": "brighttalk-fintech",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 6
+  },
+  "id": "a10e14ec58423f9b"
+ },
+ {
   "title": "From Exploration to Scale: Using Frontier Models for Proactive Cyber Defense",
   "url": "https://www.brighttalk.com/webcast/288/676638",
   "category": "siber-guvenlik",
@@ -1337,6 +1498,43 @@
    "llm_relevance": 7
   },
   "id": "7e9e86e8d6660cb3"
+ },
+ {
+  "title": "From Risk to ROI: 2026 Security Strategy for Financial Institutions",
+  "url": "/go/v1/ASSKvBm03LFNayBSBAHmhQRHtnumxu8s-zBqKEElg8Mkuclc-m3m98r7Bwnp1LaVZSe9pQkpAEpgcvRpYOScYCz3aHHQx-CpxctUPvgDk_DttmJSZaxm9xkUl2cv2wKdpGFR0SymbZLbkZ5NZeYVbaOFm9Uke8VK5owfcKkQFw08WbAan6Vcqo2pWgjYgbZtRCzurwGzVNkMtuBQ9hg9t0JYpKiBnCjbgrL2-BYeyVmlFal9GOWioTWcrSxgZ1hG2dTaDZPYDQg",
+  "category": "siber-guvenlik",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "query": "cybersecurity financial sector webinar 2026",
+   "snippet": "In this webinar, we’re joined by industry veterans Ken Palla and Robert Duncan to look at the latest criminal advances targeting financial institutions…",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "a04e4f1f1ad288f6"
+ },
+ {
+  "title": "From legacy to zero trust: the crossroads of today's FinTech",
+  "url": "https://www.brighttalk.com/webinar/from-legacy-to-zero-trust-the-crossroads-of-todays-fintech/",
+  "category": "merkez-bankaciligi",
+  "source": "brighttalk-fintech",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 6
+  },
+  "id": "95c6bdb135173230"
  },
  {
   "title": "Future of Banking: Financial market innovation, AI and the changing shape of banking with support of Rokos Capital Management",
@@ -1412,6 +1610,23 @@
   "id": "278ff0306ef44289"
  },
  {
+  "title": "How to make an AI implementation happen…",
+  "url": "https://www.brighttalk.com/webinar/how-to-make-an-ai-implementation-happen/",
+  "category": "merkez-bankaciligi",
+  "source": "brighttalk-fintech",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 7
+  },
+  "id": "3b6a2b9baca62662"
+ },
+ {
   "title": "IIA Cybersecurity Virtual Conference",
   "url": "https://www.theiia.org/en/events/conference/virtual-conferences/cybersecurity-virtual-conference/",
   "category": "siber-guvenlik",
@@ -1452,23 +1667,6 @@
   "id": "13ddb7c36ab5e5c0"
  },
  {
-  "title": "Identity Before Intelligence: Securing Hybrid and AI-Enabled Networks",
-  "url": "https://www.brighttalk.com/webcast/288/677441",
-  "category": "siber-guvenlik",
-  "source": "brighttalk-infosec",
-  "start_date": null,
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-10-12",
-  "needs_review": true,
-  "extra": {
-   "llm_relevance": 7
-  },
-  "id": "507af6f6c222495e"
- },
- {
   "title": "Identity Is the New Front Line: Rethinking IAM for AI Agents",
   "url": "https://www.brighttalk.com/webcast/288/678084",
   "category": "siber-guvenlik",
@@ -1484,23 +1682,6 @@
    "llm_relevance": 8
   },
   "id": "7be10054def4d9b5"
- },
- {
-  "title": "Identity Is the New Perimeter: Defend Against the Authentication-First Attack",
-  "url": "https://www.brighttalk.com/webcast/288/677227",
-  "category": "siber-guvenlik",
-  "source": "brighttalk-infosec",
-  "start_date": null,
-  "end_date": null,
-  "city": null,
-  "country": null,
-  "online": true,
-  "first_seen": "2026-10-12",
-  "needs_review": true,
-  "extra": {
-   "llm_relevance": 6
-  },
-  "id": "4556689fb89aba31"
  },
  {
   "title": "Istanbul Fintech Week 2026 - Fintech Zone İstanbul",
@@ -1559,6 +1740,43 @@
    "llm_relevance": 6
   },
   "id": "aafdb5c8c5d79128"
+ },
+ {
+  "title": "Kommunity, Dijitalpark Teknokent'te Yapay Zekâ Ölçeklendirme ...",
+  "url": "https://www.teknomatx.com/etkinlik/kommunity-dijitalpark-teknokentte-yapay-zeka-olceklendirme-etkinligi-duzenliyor-655",
+  "category": "yapay-zeka",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": false,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "query": "kommunity.com yapay zeka etkinlik Ankara İstanbul",
+   "snippet": "Katılımcılar, yapay zekâ destekli savunma yazılımı geliştirmeden finans sektöründeki kalite süreçlerine, kodlama asistanlarından mühendislik ajanlarına kadar geniş bir yelpazede sunumları dinleme fırs",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "27c2e8929653244f"
+ },
+ {
+  "title": "NEXUM Cloud’s AI Platform Adoption Framework AI as a Service",
+  "url": "https://www.brighttalk.com/webinar/nexum-clouds-ai-platform-adoption-framework-ai-as-a-service/",
+  "category": "merkez-bankaciligi",
+  "source": "brighttalk-fintech",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 7
+  },
+  "id": "ff4f85a701cc14c7"
  },
  {
   "title": "No Blind Spots: Securing your AI Deployments Against Security Attacks",
@@ -1715,6 +1933,23 @@
   "id": "402e0d9199a23cd8"
  },
  {
+  "title": "Pragmatic AI Governance: Securing Enterprise Intelligence at Scale",
+  "url": "https://www.brighttalk.com/webcast/288/681451",
+  "category": "siber-guvenlik",
+  "source": "brighttalk-infosec",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 9
+  },
+  "id": "221c8396dce1434c"
+ },
+ {
   "title": "Preparing for the 2027 Threatscape: A New Strategy for Operational Resilience",
   "url": "https://www.brighttalk.com/webcast/288/677918",
   "category": "siber-guvenlik",
@@ -1748,6 +1983,26 @@
    "llm_relevance": 7
   },
   "id": "393c92b0530bdb1c"
+ },
+ {
+  "title": "Quantum Safe Cryptography Conference 2027 | ETSI/IQC Tokyo",
+  "url": "https://www.etsi.org/events/etsi-iqc-quantum-safe-cryptography-conference-2027/",
+  "category": "kuantum",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": false,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "query": "ETSI IQC quantum safe cryptography workshop 2026",
+   "snippet": "Deadline: 18 December 2026. ETSI and the Institute for Quantum Computing are organising their next joint event, the ETSI/IQC Quantum Safe Cryptography Conference in Tokyo from 29 June until 1 July 202",
+   "engine": "ddg",
+   "llm_relevance": 9
+  },
+  "id": "dc03a8caf597f739"
  },
  {
   "title": "Quantum Threats and Where to Overcome Them",
@@ -1839,6 +2094,57 @@
   "id": "299287a5b1a91811"
  },
  {
+  "title": "Secure Before You Scale: What Successful Companies Implement to Keep AI Safe and Compliant",
+  "url": "https://www.brighttalk.com/webcast/288/681548",
+  "category": "siber-guvenlik",
+  "source": "brighttalk-infosec",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 8
+  },
+  "id": "b888e6f9635017a1"
+ },
+ {
+  "title": "Securing and Governing AI Agents in 7 Days",
+  "url": "https://www.brighttalk.com/webcast/288/681433",
+  "category": "siber-guvenlik",
+  "source": "brighttalk-infosec",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 9
+  },
+  "id": "ddca57f3ea5b341c"
+ },
+ {
+  "title": "Self-Sovereign Identity: New Recurring Revenue for Existing Data",
+  "url": "https://www.brighttalk.com/webinar/self-sovereign-identity-new-recurring-revenue-for-existing-data/",
+  "category": "merkez-bankaciligi",
+  "source": "brighttalk-fintech",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 6
+  },
+  "id": "bb161fcd79ee4b70"
+ },
+ {
   "title": "Seminars, Webinars, & High-level Events",
   "url": "https://www.cef.imf.org/content/cef-imf/en1/News/seminars--webinars----high-level-events.html",
   "category": "merkez-bankaciligi",
@@ -1879,8 +2185,8 @@
   "id": "4c92aa469fb906c4"
  },
  {
-  "title": "The Agentic Supply Chain: When AI Attacks, Defends, and Decides",
-  "url": "https://www.brighttalk.com/webcast/288/677288",
+  "title": "Strengthen Human Oversight for AI-Driven Decisions",
+  "url": "https://www.brighttalk.com/webcast/288/681520",
   "category": "siber-guvenlik",
   "source": "brighttalk-infosec",
   "start_date": null,
@@ -1888,12 +2194,49 @@
   "city": null,
   "country": null,
   "online": true,
-  "first_seen": "2026-10-12",
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 8
+  },
+  "id": "0bf2eff39326687c"
+ },
+ {
+  "title": "TRAI Meetup | Türkiye Yapay Zeka İnisiyatifi - turkiye.ai",
+  "url": "https://turkiye.ai/en/trai-meetup/",
+  "category": "yapay-zeka",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "query": "TRAI yapay zeka meetup etkinlik",
+   "snippet": "At our TRAI Meet-Up events, held on the third Wednesday of each month, we explore the latest developments and smart solutions that artificial intelligence offers across different industries.",
+   "engine": "ddg",
+   "llm_relevance": 9
+  },
+  "id": "a638c0ed4ca0de84"
+ },
+ {
+  "title": "The Governed Hybrid Workforce: Policy and Controls for Human and AI Agents",
+  "url": "https://www.brighttalk.com/webcast/288/676729",
+  "category": "siber-guvenlik",
+  "source": "brighttalk-infosec",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
   "needs_review": true,
   "extra": {
    "llm_relevance": 7
   },
-  "id": "8a02829bc41bec07"
+  "id": "da7bf8e55c923a02"
  },
  {
   "title": "The Harder Problem: Proving Action Correctness in the Age of Agentic AI",
@@ -2017,6 +2360,43 @@
    "llm_relevance": 6
   },
   "id": "7bc179d063257568"
+ },
+ {
+  "title": "Türkiye Yapay Zeka İnisiyatifi - Meetup",
+  "url": "https://www.meetup.com/turkiye-yapay-zeka-inisiyatifi/",
+  "category": "yapay-zeka",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "query": "TRAI yapay zeka meetup etkinlik",
+   "snippet": "TRAI Meet-Up etkinlik tarihi yaklaştığında duyurulu. TRAI Meet-Up profesyonel olarak kayda alınır ve fotoğraflanır. Türkiye Yapay Zeka İnisiyatifi (TRAI); ilgili tüm paydaşların destek verdiği, Türkiy",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "eab735ef30251e20"
+ },
+ {
+  "title": "Using AI in Cyber Security: Boon or Bust?",
+  "url": "https://www.brighttalk.com/webcast/15321/524000",
+  "category": "yapay-zeka",
+  "source": "brighttalk-ai",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 7
+  },
+  "id": "ffb44dd9cde6c774"
  },
  {
   "title": "Weakest Link: How Security Gaps and Bad AI Hygiene Can Kill a Business",
@@ -2166,6 +2546,23 @@
   "id": "fcf4f0082d581f68"
  },
  {
+  "title": "Where crypto meets payments: CBDCs, stablecoins, and digital rails in context",
+  "url": "https://www.brighttalk.com/webinar/where-crypto-meets-payments-cbdcs-stablecoins-and-digital-rails-in-context/",
+  "category": "merkez-bankaciligi",
+  "source": "brighttalk-fintech",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": true,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "llm_relevance": 8
+  },
+  "id": "14df680476c347f7"
+ },
+ {
   "title": "Winter Cyber Solutions Fest 2026: Finance and Banking | SANS Institute",
   "url": "/go/v1/AcjFwcsQCgnvaxbxyAGcwsgtYX31ZWK7fYXAnSp2hZ74WgP2fkVZpp7nsdljKRtmP_DM8Uk0QU12pG3tpnkTfPwog3WD6yi__rzLGo0Ry_Z7Inbs-b7tFlDvgltVvg8qYnn-qTxZhTuFCZ3x_bPP6nUb71kAMMl2LSo4k189EM499LlpRl4hl0DcbHSDiUi6VcV44aTKl1VWJP4PMBE_Un-Ex3UL7dnaLRPm2lypXJmnUN32PvXZ0_Kr3b8dXm_iCQ",
   "category": "siber-guvenlik",
@@ -2184,6 +2581,26 @@
    "llm_relevance": 7
   },
   "id": "0f4554fccc8d1b52"
+ },
+ {
+  "title": "Winter Cyber Solutions Fest 2026: Finance and Banking | SANS Institute",
+  "url": "/go/v1/ASSKvBm03LFNayBSBAHmhQRHtnumxu8s-zBqKEElhJgD3gjbXt6AsIlTpZeLe4K-KovwZjT4lSv59IGSxg7kDtyuH-kG_6ZVUY7sFx0GEyqj5ddJxDHyc5g2n19FukeCf5vz2g-PuoTtgEDrpPd4lKwCgRRe9RkwqVtW7S-uFRngV0Hz-HYT0Ci7U9V0cjUv3oxa-AlN7P4rDbNIJWzZhApRNPq-YrrAhbfAMDyUip89sRV8d01LF5m7i6_Xe9weCA",
+  "category": "siber-guvenlik",
+  "source": "ddg-kesif",
+  "start_date": null,
+  "end_date": null,
+  "city": null,
+  "country": null,
+  "online": null,
+  "first_seen": "2026-12-14",
+  "needs_review": true,
+  "extra": {
+   "query": "cybersecurity financial sector webinar 2026",
+   "snippet": "This session explores how leading financial organizations are shifting to continuous exposure management to detect risk in real time, prioritize threats by business impact, and automate…",
+   "engine": "ddg",
+   "llm_relevance": 7
+  },
+  "id": "5bdbcb03ef219863"
  },
  {
   "title": "Your AI Incident Responder Joined the Attack: Automation as Vulnerability",
